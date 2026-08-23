@@ -1,20 +1,20 @@
-// Particles Configuration with Confetti and Stars
+// Particles Configuration with Continuous Confetti & Interactive Bursts
 function initParticles() {
     const heroSection = document.querySelector('.hero');
     const particlesContainer = document.getElementById('particles-container');
-    const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // Keep the interaction working when the optional CDN library is blocked
-    // (common on a local server or with an ad blocker).
+    if (prefersReducedMotion || !heroSection) return;
+
+    // Fallback confetti if CDN is blocked
     if (typeof window.confetti === 'undefined') {
-        window.confetti = ({ particleCount = 24, origin = { x: .5, y: .5 }, colors = ['#764ba2', '#ff6b9d', '#ffd700'], scalar = 1 } = {}) => {
+        window.confetti = ({ particleCount = 24, origin = { x: 0.5, y: 0.5 }, colors = ['#764ba2', '#ff6b9d', '#ffd700'], scalar = 1 } = {}) => {
             if (!document.body) return;
             if (!document.getElementById('local-confetti-styles')) {
                 const style = document.createElement('style');
                 style.id = 'local-confetti-styles';
                 style.textContent = `
-                    .local-confetti-piece { position: fixed; width: 8px; height: 12px; pointer-events: none; z-index: 1201; animation: local-confetti-fall var(--fall-time) ease-out forwards; }
+                    .local-confetti-piece { position: fixed; width: 8px; height: 12px; pointer-events: none; z-index: 1201; animation: local-confetti-fall var(--fall-time) ease-out forwards; will-change: transform, opacity; }
                     @keyframes local-confetti-fall { to { opacity: 0; transform: translate3d(var(--dx), var(--dy), 0) rotate(var(--spin)); } }
                 `;
                 document.head.append(style);
@@ -31,31 +31,21 @@ function initParticles() {
                 piece.style.setProperty('--dx', `${Math.cos(angle) * distance}px`);
                 piece.style.setProperty('--dy', `${Math.sin(angle) * distance + 140}px`);
                 piece.style.setProperty('--spin', `${Math.round(Math.random() * 900 - 450)}deg`);
-                piece.style.setProperty('--fall-time', `${1.1 + Math.random() * .8}s`);
+                piece.style.setProperty('--fall-time', `${1.1 + Math.random() * 0.8}s`);
                 document.body.append(piece);
                 window.setTimeout(() => piece.remove(), 2200);
             }
         };
     }
 
-    // Touch devices still need the interactive burst on tap. Only the
-    // continuous ambient stream is skipped there to avoid unnecessary work.
-    if (!particlesContainer || typeof confetti === 'undefined' || !heroSection || prefersReducedMotion) {
-        console.warn('Particles container or confetti library not found');
-        return;
-    }
-
-    if (window.__particlesInitialized) {
-        return;
-    }
+    if (window.__particlesInitialized) return;
     window.__particlesInitialized = true;
 
-    // Configuration for continuous confetti effect
     const defaults = {
         startVelocity: 12,
         spread: 360,
-        ticks: 80,
-        zIndex: 0,
+        ticks: 90,
+        zIndex: 1,
         disableForReducedMotion: true
     };
 
@@ -63,87 +53,89 @@ function initParticles() {
         return Math.random() * (max - min) + min;
     }
 
-    // Create continuous confetti particles (background ambient)
-    const interval = isTouchDevice ? null : setInterval(function() {
-        if (document.hidden) {
+    let isHeroVisible = true;
+    if ('IntersectionObserver' in window && heroSection) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                isHeroVisible = entry.isIntersecting;
+            });
+        }, { threshold: 0.05 });
+        observer.observe(heroSection);
+    }
+
+    // Continuous celebration stream (rich confetti & golden stars)
+    const interval = setInterval(function() {
+        if (document.hidden || !isHeroVisible || typeof confetti === 'undefined') {
             return;
         }
 
-        const particleCount = 1;
-
-        // Launch confetti from random positions
+        // Multi-color festive confetti
         confetti({
             ...defaults,
-            particleCount,
+            particleCount: 2,
             origin: {
                 x: randomInRange(0.1, 0.9),
-                y: Math.random() - 0.2
+                y: Math.random() * 0.3 - 0.1
             },
-            colors: ['#667eea', '#764ba2', '#f093fb', '#ff6b9d', '#ffd700', '#ff8fab'],
+            colors: ['#667eea', '#764ba2', '#f093fb', '#ff6b9d', '#ffd700', '#ff8fab', '#a855f7'],
             shapes: ['circle', 'square'],
-            scalar: randomInRange(0.35, 0.65),
+            scalar: randomInRange(0.4, 0.75),
             drift: randomInRange(-0.25, 0.25)
         });
 
-        // Add some stars
+        // Golden stars stream
         confetti({
             ...defaults,
-            particleCount: 1,
+            particleCount: 2,
             origin: {
                 x: randomInRange(0.1, 0.9),
-                y: Math.random() - 0.2
+                y: Math.random() * 0.3 - 0.1
             },
-            colors: ['#ffd700', '#fff', '#ffed4e'],
+            colors: ['#ffd700', '#ffffff', '#ffed4e', '#fde047'],
             shapes: ['star'],
-            scalar: randomInRange(0.45, 0.8),
+            scalar: randomInRange(0.5, 0.9),
             drift: randomInRange(-0.2, 0.2)
         });
+    }, 900);
 
-    }, 1200);
+    // Click / tap celebration explosion
+    heroSection.addEventListener('click', function(e) {
+        if (e.target.closest('a') || e.target.closest('button') || typeof confetti === 'undefined') {
+            return;
+        }
 
-    // ==================== INTERACTIVE EFFECTS ====================
+        const rect = heroSection.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width;
+        const y = (e.clientY - rect.top) / rect.height;
 
-    // Click anywhere on hero section for confetti burst
-    if (heroSection) {
-        heroSection.addEventListener('click', function(e) {
-            const rect = heroSection.getBoundingClientRect();
-            const x = (e.clientX - rect.left) / rect.width;
-            const y = (e.clientY - rect.top) / rect.height;
-
-            // Big confetti explosion at click position
-            confetti({
-                particleCount: 50,
-                spread: 80,
-                origin: { x, y },
-                colors: ['#667eea', '#764ba2', '#f093fb', '#ff6b9d', '#ffd700', '#ff8fab', '#f5576c'],
-                shapes: ['circle', 'square'],
-                scalar: randomInRange(0.8, 1.5),
-                startVelocity: 30,
-                ticks: 120,
-                zIndex: 1200
-            });
-
-            // Add stars burst
-            confetti({
-                particleCount: 20,
-                spread: 100,
-                origin: { x, y },
-                colors: ['#ffd700', '#fff', '#ffed4e'],
-                shapes: ['star'],
-                scalar: randomInRange(1, 2),
-                startVelocity: 35,
-                ticks: 150,
-                zIndex: 1200
-            });
+        confetti({
+            particleCount: 50,
+            spread: 85,
+            origin: { x, y },
+            colors: ['#667eea', '#764ba2', '#f093fb', '#ff6b9d', '#ffd700', '#ff8fab', '#f5576c', '#a855f7'],
+            shapes: ['circle', 'square'],
+            scalar: randomInRange(0.8, 1.4),
+            startVelocity: 28,
+            ticks: 120,
+            zIndex: 1200
         });
 
-        if (interval) {
-            window.addEventListener('beforeunload', () => clearInterval(interval), { once: true });
-        }
-    }
+        confetti({
+            particleCount: 25,
+            spread: 100,
+            origin: { x, y },
+            colors: ['#ffd700', '#fff', '#ffed4e', '#fde047'],
+            shapes: ['star'],
+            scalar: randomInRange(1.0, 1.8),
+            startVelocity: 32,
+            ticks: 140,
+            zIndex: 1200
+        });
+    });
+
+    window.addEventListener('beforeunload', () => clearInterval(interval), { once: true });
 }
 
-// Initialize on page load
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initParticles);
 } else {

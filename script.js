@@ -34,14 +34,16 @@ function createHeroCharacterSilhouettes() {
     container.innerHTML = '';
 
     const zones = [
-        { class: 'hero-character-left', opacity: [0.65, 0.85] },
-        { class: 'hero-character-right', opacity: [0.65, 0.85] },
-        { class: 'hero-character-top-right', opacity: [0.15, 0.30] },
-        { class: 'hero-character-bottom-left', opacity: [0.15, 0.30] },
-        { class: 'hero-character-bottom-right', opacity: [0.15, 0.30] }
+        { class: 'hero-character-left', opacity: [0.75, 0.90] },
+        { class: 'hero-character-right', opacity: [0.75, 0.90] },
+        { class: 'hero-character-top-left', opacity: [0.65, 0.80] },
+        { class: 'hero-character-top-right', opacity: [0.65, 0.80] },
+        { class: 'hero-character-bottom-left', opacity: [0.55, 0.70] },
+        { class: 'hero-character-bottom-right', opacity: [0.55, 0.70] }
     ];
 
     const shuffledImages = shuffled(HERO_SILHOUETTE_IMAGES);
+    const fragment = document.createDocumentFragment();
 
     zones.forEach((zone, index) => {
         if (index >= shuffledImages.length) return;
@@ -66,12 +68,14 @@ function createHeroCharacterSilhouettes() {
             img.remove();
         }, { once: true });
 
-        container.appendChild(img);
-
         if (img.complete) {
             img.classList.add('hero-character-loaded');
         }
+
+        fragment.appendChild(img);
     });
+
+    container.appendChild(fragment);
 }
 
 let heroSilhouetteMobileState = window.matchMedia('(max-width: 768px)').matches;
@@ -91,10 +95,18 @@ function updateWorkYearsStat() {
     
     // 1. Расчет лет профессиональной деятельности
     const diffYears = diffTime / (1000 * 60 * 60 * 24 * 365.25);
-    const formattedYears = diffYears.toFixed(1); // Округляем до одного знака после запятой (например, 8.7)
+    const wholeYears = Math.round(diffYears);
     
-    // В русском языке дробные числа согласуются с формой родительного падежа единственного числа: "года"
-    const yearsText = `${formattedYears} года`;
+    const getYearsPlural = (num) => {
+        const n = Math.abs(num) % 100;
+        const lastDigit = n % 10;
+        if (n > 10 && n < 20) return 'лет';
+        if (lastDigit === 1) return 'год';
+        if (lastDigit >= 2 && lastDigit <= 4) return 'года';
+        return 'лет';
+    };
+
+    const yearsText = `${wholeYears} ${getYearsPlural(wholeYears)}`;
 
     // 2. Расчет проведенных праздников (1.3 праздника в день)
     const diffDays = diffTime / (1000 * 60 * 60 * 24);
@@ -493,27 +505,8 @@ rippleStyle.textContent = `
 `;
 document.head.appendChild(rippleStyle);
 
-// ==================== PARALLAX EFFECT FOR HERO ====================
-// Оставляем параллакс только на больших экранах, чтобы избежать дёргания на планшетах/мобилках
-const enableHeroParallax = !reduceHeaderAnimations;
+// Hero scroll parallax is handled synchronously in js/parallax.js to prevent transform jumping
 
-if (enableHeroParallax) {
-    window.addEventListener('scroll', () => {
-        const scrolled = window.pageYOffset;
-        const heroContent = document.querySelector('.hero-content');
-        const floatingShapes = document.querySelectorAll('.shape');
-
-        if (heroContent) {
-            heroContent.style.transform = `translateY(${scrolled * 0.5}px)`;
-            heroContent.style.opacity = 1 - (scrolled / 600);
-        }
-
-        floatingShapes.forEach((shape, index) => {
-            const speed = (index + 1) * 0.1;
-            shape.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.1}deg)`;
-        });
-    });
-}
 
 // ==================== ANIMATED COUNTER FOR STATISTICS ====================
 function animateCounter(element, target, duration = 2000) {
@@ -2007,6 +2000,185 @@ function initRaccoonDiary() {
     setStep(1);
 }
 
+// ==================== UNIVERSAL KINETIC CAROUSEL ENGINE (TOUCH + MOUSE + INERTIA) ====================
+function setupKineticCarousel(viewport, track, { baseSpeed = -0.75, uniqueCount = 10 } = {}) {
+    if (!viewport || !track) return;
+
+    let currentX = 0;
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+    let lastX = 0;
+    let velocity = 0;
+    let dragDistance = 0;
+    let isHovered = false;
+    let rafId = null;
+    let isVisible = true;
+    let isHorizontalGesture = null;
+    let cycleWidth = 0;
+
+    track._dragDistance = 0;
+    track._isDragging = false;
+
+    function updateCycleWidth() {
+        if (track.children.length > uniqueCount && track.children[uniqueCount] && track.children[0]) {
+            cycleWidth = track.children[uniqueCount].offsetLeft - track.children[0].offsetLeft;
+        }
+        if (!cycleWidth || cycleWidth < 100) {
+            cycleWidth = (track.scrollWidth / (track.children.length / uniqueCount)) || 2000;
+        }
+    }
+
+    // Measure initially and on resize
+    updateCycleWidth();
+    // Delay measurement slightly to ensure images/fonts have laid out
+    requestAnimationFrame(updateCycleWidth);
+    window.addEventListener('resize', updateCycleWidth, { passive: true });
+
+    // IntersectionObserver: sleep animation when out of view
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                isVisible = entry.isIntersecting;
+                if (entry.isIntersecting && !rafId) {
+                    rafId = requestAnimationFrame(tick);
+                }
+            });
+        }, { threshold: 0.05 });
+        observer.observe(viewport);
+    }
+
+    function wrapX(x) {
+        if (!cycleWidth) updateCycleWidth();
+        if (cycleWidth > 0) {
+            while (x <= -cycleWidth) x += cycleWidth;
+            while (x > 0) x -= cycleWidth;
+        }
+        return x;
+    }
+
+    function tick() {
+        if (!isVisible || document.hidden) {
+            rafId = requestAnimationFrame(tick);
+            return;
+        }
+
+        if (!isDragging) {
+            if (Math.abs(velocity) > 0.08) {
+                currentX += velocity;
+                velocity *= 0.94; // kinetic friction
+            } else {
+                velocity = 0;
+                if (!isHovered) {
+                    currentX += baseSpeed;
+                }
+            }
+            currentX = wrapX(currentX);
+            track.style.transform = `translate3d(${currentX.toFixed(2)}px, 0, 0)`;
+        }
+
+        rafId = requestAnimationFrame(tick);
+    }
+
+    rafId = requestAnimationFrame(tick);
+
+    // Hover detection (desktop mouse only)
+    viewport.addEventListener('mouseenter', () => { isHovered = true; });
+    viewport.addEventListener('mouseleave', () => { isHovered = false; });
+
+    // Drag / Swipe handlers
+    function handleStart(clientX, clientY) {
+        isDragging = true;
+        track._isDragging = true;
+        dragDistance = 0;
+        track._dragDistance = 0;
+        startX = clientX;
+        startY = clientY;
+        lastX = clientX;
+        velocity = 0;
+        isHorizontalGesture = null;
+        viewport.classList.add('is-dragging');
+    }
+
+    function handleMove(clientX, clientY, event) {
+        if (!isDragging) return;
+
+        const diffX = clientX - startX;
+        const diffY = clientY - startY;
+
+        if (isHorizontalGesture === null) {
+            if (Math.abs(diffX) > 6 || Math.abs(diffY) > 6) {
+                isHorizontalGesture = Math.abs(diffX) >= Math.abs(diffY);
+                if (!isHorizontalGesture) {
+                    isDragging = false;
+                    track._isDragging = false;
+                    viewport.classList.remove('is-dragging');
+                    return;
+                }
+            } else {
+                return;
+            }
+        }
+
+        if (isHorizontalGesture) {
+            if (event && event.cancelable) {
+                event.preventDefault();
+            }
+
+            const stepDelta = clientX - lastX;
+            dragDistance += Math.abs(stepDelta);
+            track._dragDistance = dragDistance;
+
+            lastX = clientX;
+            velocity = stepDelta * 1.25;
+
+            currentX = wrapX(currentX + stepDelta);
+            track.style.transform = `translate3d(${currentX.toFixed(2)}px, 0, 0)`;
+        }
+    }
+
+    function handleEnd() {
+        if (!isDragging) return;
+        isDragging = false;
+        track._isDragging = false;
+        viewport.classList.remove('is-dragging');
+        isHorizontalGesture = null;
+    }
+
+    // Touch events with passive: false for 100% reliability on Huawei / Android / iOS
+    viewport.addEventListener('touchstart', (e) => {
+        if (!e.touches || e.touches.length === 0) return;
+        handleStart(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+
+    viewport.addEventListener('touchmove', (e) => {
+        if (!e.touches || e.touches.length === 0) return;
+        handleMove(e.touches[0].clientX, e.touches[0].clientY, e);
+    }, { passive: false });
+
+    viewport.addEventListener('touchend', handleEnd, { passive: true });
+    viewport.addEventListener('touchcancel', handleEnd, { passive: true });
+
+    // Mouse events for Desktop
+    let isMouseDown = false;
+    viewport.addEventListener('mousedown', (e) => {
+        if (e.button !== 0) return;
+        isMouseDown = true;
+        handleStart(e.clientX, e.clientY);
+    });
+
+    window.addEventListener('mousemove', (e) => {
+        if (!isMouseDown) return;
+        handleMove(e.clientX, e.clientY, e);
+    });
+
+    window.addEventListener('mouseup', () => {
+        if (!isMouseDown) return;
+        isMouseDown = false;
+        handleEnd();
+    });
+}
+
 // ==================== TEAM REVERSE CAROUSEL & VIDEO CIRCLES ====================
 function initTeamCarousel() {
     const track = document.getElementById('team-carousel-track');
@@ -2015,56 +2187,13 @@ function initTeamCarousel() {
 
     // Clone cards once or twice to ensure a seamless infinite marquee
     const originalCards = Array.from(track.querySelectorAll('.team-member-card'));
+    const uniqueCount = originalCards.length || 6;
     if (originalCards.length > 0 && track.children.length === originalCards.length) {
-        // Clone twice so there are 3 sets, ensuring smooth infinite loop on all screen widths
-        originalCards.forEach(card => {
-            track.appendChild(card.cloneNode(true));
-        });
-        originalCards.forEach(card => {
-            track.appendChild(card.cloneNode(true));
-        });
+        originalCards.forEach(card => track.appendChild(card.cloneNode(true)));
+        originalCards.forEach(card => track.appendChild(card.cloneNode(true)));
     }
 
-    // Drag / Swipe handling
-    let isDown = false;
-    let startX = 0;
-    let scrollLeft = 0;
-    let dragDistance = 0;
-
-    viewport.addEventListener('mousedown', (e) => {
-        isDown = true;
-        dragDistance = 0;
-        viewport.classList.add('is-dragging');
-        startX = e.pageX - viewport.offsetLeft;
-        scrollLeft = viewport.scrollLeft;
-    });
-
-    viewport.addEventListener('mouseleave', () => {
-        isDown = false;
-        viewport.classList.remove('is-dragging');
-    });
-
-    viewport.addEventListener('mouseup', () => {
-        isDown = false;
-        viewport.classList.remove('is-dragging');
-    });
-
-    viewport.addEventListener('mousemove', (e) => {
-        if (!isDown) return;
-        e.preventDefault();
-        const x = e.pageX - viewport.offsetLeft;
-        const walk = (x - startX) * 1.5;
-        dragDistance += Math.abs(walk);
-        viewport.scrollLeft = scrollLeft - walk;
-    });
-
-    // Mark drag distance on viewport to prevent modal open on drag
-    viewport.addEventListener('click', (e) => {
-        if (dragDistance > 8) {
-            e.stopPropagation();
-            dragDistance = 0;
-        }
-    }, true);
+    setupKineticCarousel(viewport, track, { baseSpeed: 0.75, uniqueCount: uniqueCount }); // reverse direction (right)
 }
 
 function initTelegramTeamCircles() {
@@ -3117,31 +3246,30 @@ function initHolidayGallery() {
     track.style.transform = '';
     track.style.transition = '';
 
-    // A single duplicate set lets the CSS animation loop seamlessly. Unlike
-    // the former implementation, there is no permanent JavaScript animation
-    // frame, drag inertia, or clone flight calculation on every frame.
-    [...photos, ...photos].forEach((photo, cardPosition) => {
+    // 3 identical sets ensures seamless infinite loop with exact DOM cycle wrap
+    [...photos, ...photos, ...photos].forEach((photo, cardPosition) => {
         const index = cardPosition % photos.length;
-        const card = document.createElement('button');
+        const card = document.createElement('div');
         card.className = 'polaroid-card';
-        card.type = 'button';
+        card.setAttribute('role', 'button');
+        card.setAttribute('tabindex', '0');
         card.dataset.cardIndex = String(index);
         card.setAttribute('aria-label', `Открыть фото: ${captions[index]}`);
         card.innerHTML = `
-            <span class="polaroid-card-img-wrapper">
+            <div class="polaroid-card-img-wrapper">
                 <img class="polaroid-card-img" src="images/fotoprazdnik/${photo}" alt="${captions[index]}" loading="lazy" decoding="async">
-            </span>
-            <span class="polaroid-card-caption font-handwritten">${captions[index]}</span>
+            </div>
+            <p class="polaroid-card-caption font-handwritten">${captions[index]}</p>
         `;
 
-        let downX = 0;
-        card.addEventListener('pointerdown', (event) => { downX = event.clientX; });
-        card.addEventListener('click', (event) => {
-            if (Math.abs(event.clientX - downX) > 8) return;
+        card.addEventListener('click', () => {
+            if (track._isDragging || (track._dragDistance && track._dragDistance > 8)) return;
             openLightbox(index);
         });
         track.append(card);
     });
+
+    setupKineticCarousel(viewport, track, { baseSpeed: -0.75, uniqueCount: photos.length }); // scroll left
 
     function renderLightbox() {
         image.src = `images/fotoprazdnik/${photos[currentIndex]}`;

@@ -66,24 +66,15 @@
     cursor: grabbing;
 }
 
-/* Continuous scrolling track — moving to the RIGHT (reverse of holiday gallery) */
+/* Continuous scrolling track — moving to the RIGHT (powered by High-Performance JS Kinetic Engine) */
 .team-carousel-track {
     display: flex;
     gap: 28px;
     width: max-content;
     will-change: transform;
     touch-action: pan-y;
-    animation: team-carousel-scroll-reverse 36s linear infinite;
-}
-
-.team-carousel-track:hover,
-.team-carousel-viewport.is-dragging .team-carousel-track {
-    animation-play-state: paused;
-}
-
-@keyframes team-carousel-scroll-reverse {
-    from { transform: translate3d(-50%, 0, 0); }
-    to   { transform: translate3d(0, 0, 0); }
+    user-select: none;
+    -webkit-user-select: none;
 }
 
 /* Team Video Card — Telegram Video Story Aesthetic */
@@ -103,7 +94,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    touch-action: pan-y;
     user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
 }
 
 .team-member-card:hover {
@@ -270,6 +264,7 @@
     left: 0;
     width: 100%;
     height: 100%;
+    height: 100dvh;
     z-index: 1200;
     display: flex;
     align-items: center;
@@ -277,6 +272,10 @@
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 16px 12px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
 }
 
 .telegram-modal.active {
@@ -285,7 +284,7 @@
 }
 
 .telegram-modal-backdrop {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -302,20 +301,23 @@
     flex-direction: column;
     align-items: center;
     width: 90%;
-    max-width: 440px;
+    max-width: 430px;
+    margin: auto;
+    max-height: 100%;
 }
 
-/* Story circle (Telegram Video Circle style) */
+/* Story circle (Telegram Video Circle style) — Scaled dynamically with viewport height */
 .telegram-story-circle {
     position: relative;
-    width: 220px;
-    height: 220px;
+    width: clamp(130px, 20vh, 195px);
+    height: clamp(130px, 20vh, 195px);
     border-radius: 50%;
-    margin-bottom: -36px;
+    margin-bottom: clamp(-32px, -3.8vh, -22px);
     z-index: 5;
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
 }
 
 .telegram-circle-content {
@@ -349,7 +351,7 @@
 }
 
 .telegram-circle-inner-emoji {
-    font-size: 6rem;
+    font-size: clamp(3.5rem, 8vh, 5.5rem);
     animation: cozyFloat 3s infinite ease-in-out;
 }
 
@@ -397,10 +399,10 @@
     transform: translateX(-50%);
     background: #0088cc;
     color: #ffffff;
-    font-size: 0.72rem;
+    font-size: clamp(0.65rem, 1vh, 0.72rem);
     font-weight: 800;
-    letter-spacing: 1px;
-    padding: 3px 12px;
+    letter-spacing: 0.8px;
+    padding: 3px 10px;
     border-radius: 20px;
     border: 2px solid #ffffff;
     box-shadow: 0 4px 12px rgba(0, 136, 204, 0.4);
@@ -418,15 +420,16 @@
     100% { transform: scale(1);   opacity: 1; }
 }
 
-/* Info card — animation only fires when modal opens */
+/* Info card — scaled dynamically with viewport height to always fit screen */
 .telegram-modal-card {
     background: #ffffff;
-    border-radius: 28px;
-    padding: 4rem 1.8rem 2rem;
+    border-radius: clamp(18px, 2.5vh, 26px);
+    padding: clamp(2.4rem, 4.2vh, 3.6rem) clamp(1.2rem, 3vw, 1.7rem) clamp(1.1rem, 2vh, 1.6rem);
     width: 100%;
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
     text-align: center;
     position: relative;
+    box-sizing: border-box;
 }
 
 .telegram-modal.active .telegram-story-circle {
@@ -439,21 +442,22 @@
 
 .telegram-modal-close {
     position: absolute;
-    top: 14px;
-    right: 18px;
+    top: 12px;
+    right: 14px;
     background: #f1f5f9;
     border: none;
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     color: #64748b;
     cursor: pointer;
     line-height: 1;
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     transition: background 0.2s, color 0.2s, transform 0.2s;
+    z-index: 10;
 }
 
 .telegram-modal-close:hover {
@@ -463,61 +467,61 @@
 }
 
 .telegram-member-name {
-    font-size: 1.7rem;
+    font-size: clamp(1.25rem, 2.4vh, 1.6rem);
     font-weight: 800;
     color: var(--text-dark);
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.15rem;
 }
 
 .telegram-member-role {
-    font-size: 0.85rem;
+    font-size: clamp(0.72rem, 1.2vh, 0.82rem);
     color: #0088cc;
     font-weight: 700;
-    margin-bottom: 1.2rem;
+    margin-bottom: clamp(0.6rem, 1.4vh, 1rem);
     text-transform: uppercase;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.1px;
 }
 
 .telegram-member-details {
     background: #f8f6ff;
-    border-radius: 18px;
-    padding: 1rem 1.2rem;
-    margin-bottom: 1.2rem;
+    border-radius: 16px;
+    padding: clamp(0.6rem, 1.2vh, 0.9rem) clamp(0.8rem, 2vw, 1.1rem);
+    margin-bottom: clamp(0.6rem, 1.4vh, 1rem);
     text-align: left;
     display: flex;
     flex-direction: column;
-    gap: 0.8rem;
+    gap: clamp(0.4rem, 0.8vh, 0.7rem);
 }
 
 .detail-label {
-    font-size: 0.72rem;
+    font-size: clamp(0.65rem, 1vh, 0.72rem);
     color: var(--text-gray);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    margin-bottom: 0.15rem;
+    margin-bottom: 0.1rem;
 }
 
 .telegram-member-superpower,
 .telegram-member-roles {
-    font-size: 0.92rem;
+    font-size: clamp(0.82rem, 1.35vh, 0.9rem);
     color: var(--text-dark);
     font-weight: 600;
     margin: 0;
-    line-height: 1.4;
+    line-height: 1.35;
 }
 
 .telegram-member-quote {
     font-style: italic;
     color: #4a5568;
-    line-height: 1.6;
-    font-size: 0.95rem;
+    line-height: 1.45;
+    font-size: clamp(0.8rem, 1.35vh, 0.92rem);
     position: relative;
-    padding: 0.8rem 1.2rem;
-    margin: 0 0 1.4rem;
+    padding: clamp(0.5rem, 0.9vh, 0.75rem) clamp(0.8rem, 1.5vw, 1.1rem);
+    margin: 0 0 clamp(0.7rem, 1.4vh, 1.2rem);
     background: rgba(124, 58, 237, 0.04);
     border-left: 3px solid rgba(124, 58, 237, 0.25);
-    border-radius: 0 12px 12px 0;
+    border-radius: 0 10px 10px 0;
     text-align: left;
 }
 
@@ -525,16 +529,17 @@
 .tg-cta-btn {
     display: block;
     width: 100%;
-    padding: 0.9rem 1.4rem;
+    padding: clamp(0.65rem, 1.2vh, 0.85rem) 1.2rem;
     background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
     color: #ffffff;
-    font-size: 1rem;
+    font-size: clamp(0.88rem, 1.4vh, 0.98rem);
     font-weight: 700;
     text-align: center;
     border-radius: 50px;
     text-decoration: none;
     box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
     transition: transform 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
 }
 
 .tg-cta-btn:hover {
@@ -552,10 +557,34 @@
         width: 120px;
         height: 120px;
     }
-    
+}
+
+@media (max-height: 700px) {
+    .telegram-modal {
+        padding: 10px 8px;
+    }
     .telegram-story-circle {
-        width: 180px;
-        height: 180px;
-        margin-bottom: -28px;
+        width: 130px;
+        height: 130px;
+        margin-bottom: -22px;
+    }
+    .telegram-modal-card {
+        padding-top: 2.2rem;
+        padding-bottom: 0.9rem;
+    }
+    .telegram-member-quote {
+        margin-bottom: 0.6rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+@media (max-height: 560px) {
+    .telegram-member-quote {
+        display: none;
+    }
+    .telegram-story-circle {
+        width: 110px;
+        height: 110px;
+        margin-bottom: -18px;
     }
 }
