@@ -698,27 +698,39 @@ function createSnowFromButton() {
     }
 
     let snowActive = true;
-    const stopOffset = (header.offsetHeight || 80) * 1.2;
 
-    if (!isMobileHeader) {
-        window.addEventListener('scroll', () => {
-            if (window.pageYOffset > stopOffset) {
-                snowActive = false;
-            }
-        });
+    function isHeaderVisible() {
+        if (header.classList.contains('header-hidden')) return false;
+        if (header.style.transform && header.style.transform.includes('-100%')) return false;
+        return true;
     }
 
-    const minInterval = isMobileHeader ? 180 : 50;
-    const maxInterval = isMobileHeader ? 320 : 140;
+    window.addEventListener('scroll', () => {
+        if (!isHeaderVisible()) {
+            header.querySelectorAll('.button-snowflake').forEach(el => el.remove());
+        }
+    }, { passive: true });
+
+    const minInterval = isMobileHeader ? 240 : 60;
+    const maxInterval = isMobileHeader ? 400 : 150;
 
     function spawnSnowflake() {
         if (!snowActive) return;
 
+        if (!isHeaderVisible()) {
+            setTimeout(spawnSnowflake, 300);
+            return;
+        }
+
         const buttonRect = newYearButton.getBoundingClientRect();
+        if (buttonRect.width === 0 || buttonRect.height === 0 || buttonRect.bottom < 0) {
+            setTimeout(spawnSnowflake, 300);
+            return;
+        }
         const headerRect = header.getBoundingClientRect();
 
         const symbols = window.currentHolidayParticleSymbols || getSeasonalParticleSymbols(window.currentActiveHolidaySlug);
-        const batchCount = isMobileHeader ? 1 + Math.floor(Math.random() * 2) : 3 + Math.floor(Math.random() * 4);
+        const batchCount = isMobileHeader ? 1 : 2 + Math.floor(Math.random() * 3);
 
         for (let i = 0; i < batchCount; i++) {
             const snowflake = document.createElement('div');

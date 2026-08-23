@@ -370,3 +370,13 @@
     .logo-text { display: none; }
     .logo-link { width: 72px; padding-left: 72px; }
 }
+
+/* Pause holiday button animations & hide particles when header is scrolled off-screen */
+.header.header-hidden .mobile-holiday-btn,
+.header.header-hidden .holiday-header-btn,
+.header.header-hidden .button-snowflake {
+    animation-play-state: paused !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
