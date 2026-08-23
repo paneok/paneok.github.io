@@ -1,0 +1,276 @@
+/* ==========================================================================
+   NATIVE AGE ZONES HERO & STICKY BAR STYLES (Zero Layout Shift)
+   ========================================================================== */
+
+/* Top Native Segmented Zones in Hero */
+.hero-age-zones {
+    display: flex;
+    max-width: 960px;
+    margin: 0 auto 1.8rem;
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 20px;
+    padding: 5px;
+    gap: 6px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.18);
+    position: relative;
+    z-index: 10;
+}
+
+.hero-age-zone {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 8px;
+    border-radius: 15px;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.85);
+    transition: all 0.22s cubic-bezier(0.2, 0, 0.2, 1);
+    text-align: center;
+    user-select: none;
+    border: 1px solid transparent;
+}
+
+.hero-age-zone-title {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    line-height: 1.2;
+}
+
+.hero-age-zone-icon {
+    font-size: 1.15rem;
+}
+
+.hero-age-zone-sub {
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 3px;
+    line-height: 1.1;
+    transition: color 0.2s ease;
+}
+
+/* Hover Preview State (Desktop) */
+.hero-age-zone:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.hero-age-zone:hover .hero-age-zone-sub {
+    color: #fef08a;
+}
+
+/* Active / Locked State */
+.hero-age-zone.active {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #1e1b4b;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    transform: translateY(-2px) scale(1.02);
+}
+
+.hero-age-zone.active .hero-age-zone-title {
+    color: #4c1d95;
+}
+
+.hero-age-zone.active .hero-age-zone-sub {
+    color: #7c3aed;
+    font-weight: 700;
+}
+
+/* Zero Layout Shift Stabilizers */
+#hero-dynamic-title {
+    min-height: 2.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero-dynamic-desc {
+    min-height: 3.2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#hero-bullets-grid {
+    min-height: 48px;
+}
+
+.hero-buttons .btn {
+    min-width: 250px;
+    text-align: center;
+    justify-content: center;
+}
+
+/* Dynamic Text Morph Animation */
+.age-morph-fade {
+    animation: ageMorphFadeIn 0.3s cubic-bezier(0.2, 0, 0.2, 1) forwards;
+}
+
+@keyframes ageMorphFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   STICKY FLOATING AGE BAR (Appears on Scroll)
+   ========================================================================== */
+.sticky-age-bar {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    z-index: 990;
+    background: rgba(30, 27, 75, 0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    padding: 8px 0;
+    transform: translateY(-150%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+
+.sticky-age-bar.is-visible {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.sticky-age-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.sticky-age-label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fef08a;
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.sticky-age-tabs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 2px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.sticky-age-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.sticky-age-tab {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sticky-age-tab:hover {
+    background: rgba(255, 255, 255, 0.24);
+}
+
+.sticky-age-tab.active {
+    background: #7c3aed;
+    border-color: #a78bfa;
+    color: #ffffff;
+    box-shadow: 0 3px 12px rgba(124, 58, 237, 0.4);
+}
+
+.sticky-age-cta {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sticky-age-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+/* ==========================================================================
+   RESPONSIVE STYLES
+   ========================================================================== */
+@media (max-width: 900px) {
+    .hero-age-zones {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    .hero-age-zone {
+        flex: 1 1 calc(33.333% - 4px);
+    }
+    .sticky-age-label {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-age-zones {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+        padding: 4px;
+    }
+    .hero-age-zone:last-child {
+        grid-column: span 2;
+    }
+    .hero-age-zone {
+        padding: 8px 4px;
+    }
+    .hero-age-zone-title {
+        font-size: 0.82rem;
+    }
+    .hero-age-zone-sub {
+        font-size: 0.68rem;
+    }
+    .sticky-age-inner {
+        justify-content: center;
+    }
+    .sticky-age-cta {
+        display: none;
+    }
+}

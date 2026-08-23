@@ -261,17 +261,23 @@
                 }
             }
 
-            // 3. Мягкий контр-сдвиг центрального контента с учетом скролла (без скачков при остановке)
+            // 3. Мягкий контр-сдвиг центрального контента только для десктопа (на мобильных и планшетах скролл естественный)
             if (this.heroContent) {
-                const scrollY = this.scrollY;
-                const scrollOffsetY = scrollY < 900 ? (scrollY * 0.35) : 0;
-                const scrollOpacity = scrollY < 900 ? Math.max(0, 1 - (scrollY / 650)) : 0;
+                if (this.heroWidth <= 1024) {
+                    // На смартфонах и планшетах контент жестко зафиксирован и на 100% видим без ухода в прозрачность
+                    this.heroContent.style.transform = 'none';
+                    this.heroContent.style.opacity = '1';
+                } else {
+                    const scrollY = this.scrollY;
+                    const scrollOffsetY = scrollY < 900 ? (scrollY * 0.2) : 0;
+                    const scrollOpacity = scrollY < 900 ? Math.max(0, 1 - (scrollY / 850)) : 0;
 
-                const contentX = (-this.currentMouseX * 8).toFixed(1);
-                const contentY = ((-this.currentMouseY * 6) + scrollOffsetY).toFixed(1);
-                
-                this.heroContent.style.transform = `translate3d(${contentX}px, ${contentY}px, 0)`;
-                this.heroContent.style.opacity = scrollOpacity.toFixed(2);
+                    const contentX = (-this.currentMouseX * 8).toFixed(1);
+                    const contentY = ((-this.currentMouseY * 6) + scrollOffsetY).toFixed(1);
+                    
+                    this.heroContent.style.transform = `translate3d(${contentX}px, ${contentY}px, 0)`;
+                    this.heroContent.style.opacity = scrollOpacity.toFixed(2);
+                }
             }
 
             this.rafId = requestAnimationFrame((t) => this.animate(t));

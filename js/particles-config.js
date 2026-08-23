@@ -133,11 +133,16 @@ function initParticles() {
         });
     });
 
-    window.addEventListener('beforeunload', () => clearInterval(interval), { once: true });
+    window.addEventListener('pagehide', () => clearInterval(interval), { once: true });
 }
 
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initParticles);
+// Defer non-critical particles initialization until browser is idle
+if ('requestIdleCallback' in window) {
+    window.addEventListener('load', () => {
+        requestIdleCallback(initParticles, { timeout: 1500 });
+    });
 } else {
-    initParticles();
+    window.addEventListener('load', () => {
+        setTimeout(initParticles, 400);
+    });
 }

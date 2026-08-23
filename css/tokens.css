@@ -46,6 +46,11 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+@supports (overflow: clip) {
+    html { overflow-x: clip; }
 }
 
 @media (max-width: 768px) {

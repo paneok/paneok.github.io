@@ -3,13 +3,13 @@
    Модульная структура стилей (UI/UX Pro Max Architecture)
    ========================================================================== */
 
-@import url('css/tokens.css');
-@import url('css/header.css');
+@import url('css/tokens.css?v=20260824-mobile-overflow-fix');
+@import url('css/header.css?v=20260824-mobile-header-v4');
 @import url('css/hero.css');
 @import url('css/age-filter.css');
 @import url('css/featured-programs.css');
 @import url('css/pricing.css');
-@import url('css/components.css');
+@import url('css/components.css?v=20260824-mobile-overflow-fix');
 @import url('css/team.css');
 @import url('css/values-guarantees.css');
 @import url('css/diary.css');
@@ -19,3 +19,4 @@
 @import url('css/faq.css');
 @import url('css/catalog.css');
 @import url('css/contact.css');
+@import url('css/age-adaptive.css');

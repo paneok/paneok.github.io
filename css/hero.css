@@ -254,24 +254,78 @@
     transform: translateY(0);
 }
 
-/* Social Proof & Trust Badge (Optimized Frosted Glass) */
-.hero-trust-badge {
+/* Hero Urgent Banner */
+.hero-urgent-pill {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    background: rgba(255, 255, 255, 0.16);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    padding: 0.65rem 1.6rem;
-    border-radius: 9999px;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    font-size: 0.92rem;
+    gap: 8px;
+    background: rgba(245, 158, 11, 0.18);
+    border: 1px solid rgba(252, 211, 77, 0.45);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #fef08a;
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 0.4rem 1.1rem;
+    border-radius: 999px;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 4px 16px rgba(245, 158, 11, 0.2);
+    text-decoration: none;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.hero-urgent-pill:hover {
+    transform: translateY(-2px);
+    background: rgba(245, 158, 11, 0.28);
+    color: #ffffff;
+}
+
+/* 4 Trust Bullets Grid under Hero Buttons */
+.hero-bullets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-bullet-item {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 14px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-size: 0.86rem;
     font-weight: 600;
-    color: #FFFFFF;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
-    transform: translateZ(0);
+    line-height: 1.35;
+    text-align: left;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.hero-bullet-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .hero-bullets-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+}
+
+@media (max-width: 540px) {
+    .hero-bullets-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .trust-divider {
@@ -282,6 +336,11 @@
    RESPONSIVE HERO (Mobile & Tablet Optimization)
    ========================================================================== */
 @media (max-width: 1024px) {
+    .hero-content {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
     .hero-character {
         opacity: 0.48;
         width: clamp(110px, 18vw, 210px);

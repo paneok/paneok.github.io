@@ -148,10 +148,9 @@ function initCostCalculatorQuiz() {
 
 function initFeaturedTabs() {
     const tabBtns = document.querySelectorAll('.featured-tab-btn');
-    const heroCards = document.querySelectorAll('.featured-card-hero');
-    const showCards = document.querySelectorAll('.featured-card-show');
+    const allCards = document.querySelectorAll('.featured-card');
 
-    if (!tabBtns.length) return;
+    if (!tabBtns.length || !allCards.length) return;
 
     tabBtns.forEach(btn => {
         btn.addEventListener('click', () => {
@@ -159,16 +158,14 @@ function initFeaturedTabs() {
             btn.classList.add('active');
 
             const target = btn.getAttribute('data-target');
-            if (target === 'heroes') {
-                heroCards.forEach(c => c.style.display = 'flex');
-                showCards.forEach(c => c.style.display = 'none');
-            } else if (target === 'shows') {
-                heroCards.forEach(c => c.style.display = 'none');
-                showCards.forEach(c => c.style.display = 'flex');
-            } else {
-                heroCards.forEach(c => c.style.display = 'flex');
-                showCards.forEach(c => c.style.display = 'flex');
-            }
+            allCards.forEach(card => {
+                const category = card.getAttribute('data-category') || '';
+                if (target === 'all' || category.includes(target)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
         });
     });
 }

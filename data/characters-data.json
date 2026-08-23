@@ -7,9 +7,9 @@
       "category": "superhero",
       "emoji": "🦸‍♂️",
       "images": {
-        "main": "images/catalog/Супергерл.png",
+        "main": "images/catalog/Супергерл.webp",
         "gallery": [
-          "images/catalog/Супергерл.png"
+          "images/catalog/Супергерл.webp"
         ]
       },
       "description": {
@@ -58,9 +58,9 @@
       "category": "fairy-tale",
       "emoji": "👸",
       "images": {
-        "main": "images/catalog/Принцесса Бель.png",
+        "main": "images/catalog/Принцесса Бель.webp",
         "gallery": [
-          "images/catalog/Принцесса Бель.png"
+          "images/catalog/Принцесса Бель.webp"
         ]
       },
       "description": {
@@ -109,9 +109,9 @@
       "category": "entertainment",
       "emoji": "🤡",
       "images": {
-        "main": "images/catalog/Клоун 1.png",
+        "main": "images/catalog/Клоун 1.webp",
         "gallery": [
-          "images/catalog/Клоун 1.png"
+          "images/catalog/Клоун 1.webp"
         ]
       },
       "description": {
@@ -152,9 +152,9 @@
       "category": "fairy-tale",
       "emoji": "🧚‍♀️",
       "images": {
-        "main": "images/catalog/Фея Блум вип.png",
+        "main": "images/catalog/Фея Блум вип.webp",
         "gallery": [
-          "images/catalog/Фея Блум вип.png"
+          "images/catalog/Фея Блум вип.webp"
         ]
       },
       "description": {
@@ -203,9 +203,9 @@
       "category": "animal",
       "emoji": "🦁",
       "images": {
-        "main": "images/catalog/Дракончик.png",
+        "main": "images/catalog/Дракончик.webp",
         "gallery": [
-          "images/catalog/Дракончик.png"
+          "images/catalog/Дракончик.webp"
         ]
       },
       "description": {
@@ -251,9 +251,9 @@
       "category": "fairy-tale",
       "emoji": "🧙‍♂️",
       "images": {
-        "main": "images/catalog/Аврора.png",
+        "main": "images/catalog/Аврора.webp",
         "gallery": [
-          "images/catalog/Аврора.png"
+          "images/catalog/Аврора.webp"
         ]
       },
       "description": {
@@ -301,9 +301,9 @@
       "category": "superhero",
       "emoji": "🕷️",
       "images": {
-        "main": "images/catalog/Человек паук.jpg",
+        "main": "images/catalog/Человек паук.webp",
         "gallery": [
-          "images/catalog/Человек паук.jpg"
+          "images/catalog/Человек паук.webp"
         ]
       },
       "description": {
@@ -352,9 +352,9 @@
       "category": "cartoon",
       "emoji": "❄️",
       "images": {
-        "main": "images/catalog/Холодное сердце Эльза 1.png",
+        "main": "images/catalog/Холодное сердце Эльза 1.webp",
         "gallery": [
-          "images/catalog/Холодное сердце Эльза 1.png"
+          "images/catalog/Холодное сердце Эльза 1.webp"
         ]
       },
       "description": {
@@ -403,9 +403,9 @@
       "category": "adventure",
       "emoji": "🏴‍☠️",
       "images": {
-        "main": "images/catalog/Пират.png",
+        "main": "images/catalog/Пират.webp",
         "gallery": [
-          "images/catalog/Пират.png"
+          "images/catalog/Пират.webp"
         ]
       },
       "description": {
@@ -453,9 +453,9 @@
       "category": "animal",
       "emoji": "🦄",
       "images": {
-        "main": "images/catalog/Единорожка вип.png",
+        "main": "images/catalog/Единорожка вип.webp",
         "gallery": [
-          "images/catalog/Единорожка вип.png"
+          "images/catalog/Единорожка вип.webp"
         ]
       },
       "description": {
@@ -499,9 +499,9 @@
       "category": "superhero",
       "emoji": "🦇",
       "images": {
-        "main": "images/catalog/Бэтмен.jpg",
+        "main": "images/catalog/Бэтмен.webp",
         "gallery": [
-          "images/catalog/Бэтмен.jpg"
+          "images/catalog/Бэтмен.webp"
         ]
       },
       "description": {
@@ -551,9 +551,9 @@
       "category": "cartoon",
       "emoji": "🎀",
       "images": {
-        "main": "images/catalog/Микки Маус.png",
+        "main": "images/catalog/Микки Маус.webp",
         "gallery": [
-          "images/catalog/Микки Маус.png"
+          "images/catalog/Микки Маус.webp"
         ]
       },
       "description": {
@@ -642,10 +642,10 @@
       "category": "fairy-tale",
       "emoji": "🧜‍♀️",
       "images": {
-        "main": "images/catalog/Принцесса Русалочка 2.png",
+        "main": "images/catalog/Принцесса Русалочка 2.webp",
         "gallery": [
-          "images/catalog/Принцесса Русалочка 2.png",
-          "images/catalog/Принцесса Русалочка 1.jpg"
+          "images/catalog/Принцесса Русалочка 2.webp",
+          "images/catalog/Принцесса Русалочка 1.webp"
         ]
       },
       "description": {
@@ -686,9 +686,9 @@
       "category": "adventure",
       "emoji": "🚀",
       "images": {
-        "main": "images/catalog/Космонавт ж.png",
+        "main": "images/catalog/Космонавт ж.webp",
         "gallery": [
-          "images/catalog/Космонавт ж.png"
+          "images/catalog/Космонавт ж.webp"
         ]
       },
       "description": {
@@ -785,9 +785,9 @@
       "category": "fairy-tale",
       "emoji": "🐰",
       "images": {
-        "main": "images/catalog/Алиса.png",
+        "main": "images/catalog/Алиса.webp",
         "gallery": [
-          "images/catalog/Алиса.png"
+          "images/catalog/Алиса.webp"
         ]
       },
       "description": {
@@ -837,9 +837,9 @@
       "category": "cartoon",
       "emoji": "💄",
       "images": {
-        "main": "images/catalog/Барби.png",
+        "main": "images/catalog/Барби.webp",
         "gallery": [
-          "images/catalog/Барби.png"
+          "images/catalog/Барби.webp"
         ]
       },
       "description": {
@@ -880,9 +880,9 @@
       "category": "cartoon",
       "emoji": "👽",
       "images": {
-        "main": "images/catalog/Стич.png",
+        "main": "images/catalog/Стич.webp",
         "gallery": [
-          "images/catalog/Стич.png"
+          "images/catalog/Стич.webp"
         ]
       },
       "description": {
@@ -928,9 +928,9 @@
       "category": "cartoon",
       "emoji": "⚡",
       "images": {
-        "main": "images/catalog/Пикачу.png",
+        "main": "images/catalog/Пикачу.webp",
         "gallery": [
-          "images/catalog/Пикачу.png"
+          "images/catalog/Пикачу.webp"
         ]
       },
       "description": {
@@ -971,9 +971,9 @@
       "category": "fairy-tale",
       "emoji": "🧙‍♀️",
       "images": {
-        "main": "images/catalog/Баба Яга.png",
+        "main": "images/catalog/Баба Яга.webp",
         "gallery": [
-          "images/catalog/Баба Яга.png"
+          "images/catalog/Баба Яга.webp"
         ]
       },
       "description": {
@@ -1022,9 +1022,9 @@
       "category": "cartoon",
       "emoji": "🦔",
       "images": {
-        "main": "images/catalog/Соник.png",
+        "main": "images/catalog/Соник.webp",
         "gallery": [
-          "images/catalog/Соник.png"
+          "images/catalog/Соник.webp"
         ]
       },
       "description": {
@@ -1070,9 +1070,9 @@
       "category": "cartoon",
       "emoji": "👭",
       "images": {
-        "main": "images/catalog/Холодное сердце Анна.png",
+        "main": "images/catalog/Холодное сердце Анна.webp",
         "gallery": [
-          "images/catalog/Холодное сердце Анна.png"
+          "images/catalog/Холодное сердце Анна.webp"
         ]
       },
       "description": {
@@ -1118,9 +1118,9 @@
       "category": "cartoon",
       "emoji": "⚡",
       "images": {
-        "main": "images/catalog/Хогвардс Гарри Поттер.png",
+        "main": "images/catalog/Хогвардс Гарри Поттер.webp",
         "gallery": [
-          "images/catalog/Хогвардс Гарри Поттер.png"
+          "images/catalog/Хогвардс Гарри Поттер.webp"
         ]
       },
       "description": {
@@ -1168,9 +1168,9 @@
       "category": "cartoon",
       "emoji": "📚",
       "images": {
-        "main": "images/catalog/Хогвардс Гермиона.png",
+        "main": "images/catalog/Хогвардс Гермиона.webp",
         "gallery": [
-          "images/catalog/Хогвардс Гермиона.png"
+          "images/catalog/Хогвардс Гермиона.webp"
         ]
       },
       "description": {
@@ -1218,9 +1218,9 @@
       "category": "fairy-tale",
       "emoji": "👼",
       "images": {
-        "main": "images/catalog/Ангел.jpg",
+        "main": "images/catalog/Ангел.webp",
         "gallery": [
-          "images/catalog/Ангел.jpg"
+          "images/catalog/Ангел.webp"
         ]
       },
       "description": {
@@ -1264,9 +1264,9 @@
       "category": "cartoon",
       "emoji": "🐻",
       "images": {
-        "main": "images/catalog/Буба.jpg",
+        "main": "images/catalog/Буба.webp",
         "gallery": [
-          "images/catalog/Буба.jpg"
+          "images/catalog/Буба.webp"
         ]
       },
       "description": {
@@ -1307,9 +1307,9 @@
       "category": "fairy-tale",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Буратино.png",
+        "main": "images/catalog/Буратино.webp",
         "gallery": [
-          "images/catalog/Буратино.png"
+          "images/catalog/Буратино.webp"
         ]
       },
       "description": {
@@ -1356,9 +1356,9 @@
       "category": "cartoon",
       "emoji": "🐦",
       "images": {
-        "main": "images/catalog/Энгри бердс.png",
+        "main": "images/catalog/Энгри бердс.webp",
         "gallery": [
-          "images/catalog/Энгри бердс.png"
+          "images/catalog/Энгри бердс.webp"
         ]
       },
       "description": {
@@ -1399,9 +1399,9 @@
       "category": "cartoon",
       "emoji": "🎀",
       "images": {
-        "main": "images/catalog/Хэллоу Китти.png",
+        "main": "images/catalog/Хэллоу Китти.webp",
         "gallery": [
-          "images/catalog/Хэллоу Китти.png"
+          "images/catalog/Хэллоу Китти.webp"
         ]
       },
       "description": {
@@ -1442,9 +1442,9 @@
       "category": "cartoon",
       "emoji": "🐯",
       "images": {
-        "main": "images/catalog/Тигруля.png",
+        "main": "images/catalog/Тигруля.webp",
         "gallery": [
-          "images/catalog/Тигруля.png"
+          "images/catalog/Тигруля.webp"
         ]
       },
       "description": {
@@ -1490,9 +1490,9 @@
       "category": "animal",
       "emoji": "🐿️",
       "images": {
-        "main": "images/catalog/Белка Лиса.png",
+        "main": "images/catalog/Белка Лиса.webp",
         "gallery": [
-          "images/catalog/Белка Лиса.png"
+          "images/catalog/Белка Лиса.webp"
         ]
       },
       "description": {
@@ -1534,9 +1534,9 @@
       "category": "fantasy",
       "emoji": "🧛‍♂️",
       "images": {
-        "main": "images/catalog/Вампир Дракула.JPG",
+        "main": "images/catalog/Вампир Дракула.webp",
         "gallery": [
-          "images/catalog/Вампир Дракула.JPG"
+          "images/catalog/Вампир Дракула.webp"
         ]
       },
       "description": {
@@ -1582,9 +1582,9 @@
       "category": "fantasy",
       "emoji": "🧙‍♀️",
       "images": {
-        "main": "images/catalog/Ведьма.png",
+        "main": "images/catalog/Ведьма.webp",
         "gallery": [
-          "images/catalog/Ведьма.png"
+          "images/catalog/Ведьма.webp"
         ]
       },
       "description": {
@@ -1632,9 +1632,9 @@
       "category": "superhero",
       "emoji": "⚔️",
       "images": {
-        "main": "images/catalog/Дарт Вейдер.png",
+        "main": "images/catalog/Дарт Вейдер.webp",
         "gallery": [
-          "images/catalog/Дарт Вейдер.png"
+          "images/catalog/Дарт Вейдер.webp"
         ]
       },
       "description": {
@@ -1681,9 +1681,9 @@
       "category": "cartoon",
       "emoji": "💚",
       "images": {
-        "main": "images/catalog/Гринч.png",
+        "main": "images/catalog/Гринч.webp",
         "gallery": [
-          "images/catalog/Гринч.png"
+          "images/catalog/Гринч.webp"
         ]
       },
       "description": {
@@ -1730,9 +1730,9 @@
       "category": "cartoon",
       "emoji": "🟡",
       "images": {
-        "main": "images/catalog/Лунтик.png",
+        "main": "images/catalog/Лунтик.webp",
         "gallery": [
-          "images/catalog/Лунтик.png"
+          "images/catalog/Лунтик.webp"
         ]
       },
       "description": {
@@ -1773,9 +1773,9 @@
       "category": "fairy-tale",
       "emoji": "💃",
       "images": {
-        "main": "images/catalog/Мальвина.png",
+        "main": "images/catalog/Мальвина.webp",
         "gallery": [
-          "images/catalog/Мальвина.png"
+          "images/catalog/Мальвина.webp"
         ]
       },
       "description": {
@@ -1822,9 +1822,9 @@
       "category": "cartoon",
       "emoji": "🐻",
       "images": {
-        "main": "images/catalog/Машенька.png",
+        "main": "images/catalog/Машенька.webp",
         "gallery": [
-          "images/catalog/Машенька.png"
+          "images/catalog/Машенька.webp"
         ]
       },
       "description": {
@@ -1865,9 +1865,9 @@
       "category": "entertainment",
       "emoji": "🌺",
       "images": {
-        "main": "images/catalog/Гавайи.png",
+        "main": "images/catalog/Гавайи.webp",
         "gallery": [
-          "images/catalog/Гавайи.png"
+          "images/catalog/Гавайи.webp"
         ]
       },
       "description": {
@@ -1913,9 +1913,9 @@
       "category": "cartoon",
       "emoji": "🦄",
       "images": {
-        "main": "images/catalog/Гравити Фолз Мейбл.png",
+        "main": "images/catalog/Гравити Фолз Мейбл.webp",
         "gallery": [
-          "images/catalog/Гравити Фолз Мейбл.png"
+          "images/catalog/Гравити Фолз Мейбл.webp"
         ]
       },
       "description": {
@@ -1956,9 +1956,9 @@
       "category": "cartoon",
       "emoji": "🧭",
       "images": {
-        "main": "images/catalog/Гравити Фолз Диппер.png",
+        "main": "images/catalog/Гравити Фолз Диппер.webp",
         "gallery": [
-          "images/catalog/Гравити Фолз Диппер.png"
+          "images/catalog/Гравити Фолз Диппер.webp"
         ]
       },
       "description": {
@@ -1999,9 +1999,9 @@
       "category": "cartoon",
       "emoji": "🧛‍♀️",
       "images": {
-        "main": "images/catalog/Мейвис.png",
+        "main": "images/catalog/Мейвис.webp",
         "gallery": [
-          "images/catalog/Мейвис.png"
+          "images/catalog/Мейвис.webp"
         ]
       },
       "description": {
@@ -2042,9 +2042,9 @@
       "category": "cartoon",
       "emoji": "🐳",
       "images": {
-        "main": "images/catalog/Мелоди.png",
+        "main": "images/catalog/Мелоди.webp",
         "gallery": [
-          "images/catalog/Мелоди.png"
+          "images/catalog/Мелоди.webp"
         ]
       },
       "description": {
@@ -2085,9 +2085,9 @@
       "category": "cartoon",
       "emoji": "💛",
       "images": {
-        "main": "images/catalog/Миньон.png",
+        "main": "images/catalog/Миньон.webp",
         "gallery": [
-          "images/catalog/Миньон.png"
+          "images/catalog/Миньон.webp"
         ]
       },
       "description": {
@@ -2128,9 +2128,9 @@
       "category": "fairy-tale",
       "emoji": "🕌",
       "images": {
-        "main": "images/catalog/Принцесса Жасмин.png",
+        "main": "images/catalog/Принцесса Жасмин.webp",
         "gallery": [
-          "images/catalog/Принцесса Жасмин.png"
+          "images/catalog/Принцесса Жасмин.webp"
         ]
       },
       "description": {
@@ -2176,9 +2176,9 @@
       "category": "fairy-tale",
       "emoji": "👸",
       "images": {
-        "main": "images/catalog/Принцесса Золушка.png",
+        "main": "images/catalog/Принцесса Золушка.webp",
         "gallery": [
-          "images/catalog/Принцесса Золушка.png"
+          "images/catalog/Принцесса Золушка.webp"
         ]
       },
       "description": {
@@ -2222,9 +2222,9 @@
       "category": "fairy-tale",
       "emoji": "👑",
       "images": {
-        "main": "images/catalog/Принцесса София.png",
+        "main": "images/catalog/Принцесса София.webp",
         "gallery": [
-          "images/catalog/Принцесса София.png"
+          "images/catalog/Принцесса София.webp"
         ]
       },
       "description": {
@@ -2268,9 +2268,9 @@
       "category": "fairy-tale",
       "emoji": "🤴",
       "images": {
-        "main": "images/catalog/Принц.png",
+        "main": "images/catalog/Принц.webp",
         "gallery": [
-          "images/catalog/Принц.png"
+          "images/catalog/Принц.webp"
         ]
       },
       "description": {
@@ -2316,9 +2316,9 @@
       "category": "adventure",
       "emoji": "🏰",
       "images": {
-        "main": "images/catalog/Форт Боярд.png",
+        "main": "images/catalog/Форт Боярд.webp",
         "gallery": [
-          "images/catalog/Форт Боярд.png"
+          "images/catalog/Форт Боярд.webp"
         ]
       },
       "description": {
@@ -2363,9 +2363,9 @@
       "category": "cartoon",
       "emoji": "🐶",
       "images": {
-        "main": "images/catalog/Круэлла.png",
+        "main": "images/catalog/Круэлла.webp",
         "gallery": [
-          "images/catalog/Круэлла.png"
+          "images/catalog/Круэлла.webp"
         ]
       },
       "description": {
@@ -2407,9 +2407,9 @@
       "category": "film",
       "emoji": "🪆",
       "images": {
-        "main": "images/catalog/Кукла Аннабель.png",
+        "main": "images/catalog/Кукла Аннабель.webp",
         "gallery": [
-          "images/catalog/Кукла Аннабель.png"
+          "images/catalog/Кукла Аннабель.webp"
         ]
       },
       "description": {
@@ -2450,9 +2450,9 @@
       "category": "film",
       "emoji": "🔪",
       "images": {
-        "main": "images/catalog/Кукла Чаки.png",
+        "main": "images/catalog/Кукла Чаки.webp",
         "gallery": [
-          "images/catalog/Кукла Чаки.png"
+          "images/catalog/Кукла Чаки.webp"
         ]
       },
       "description": {
@@ -2493,9 +2493,9 @@
       "category": "cartoon",
       "emoji": "🎀",
       "images": {
-        "main": "images/catalog/Куроми.png",
+        "main": "images/catalog/Куроми.webp",
         "gallery": [
-          "images/catalog/Куроми.png"
+          "images/catalog/Куроми.webp"
         ]
       },
       "description": {
@@ -2538,10 +2538,10 @@
       "category": "cartoon",
       "emoji": "🐞",
       "images": {
-        "main": "images/catalog/Леди Баг 1.png",
+        "main": "images/catalog/Леди Баг 1.webp",
         "gallery": [
-          "images/catalog/Леди Баг 1.png",
-          "images/catalog/Леди баг 2.png"
+          "images/catalog/Леди Баг 1.webp",
+          "images/catalog/Леди баг 2.webp"
         ]
       },
       "description": {
@@ -2591,9 +2591,9 @@
       "category": "superhero",
       "emoji": "🦸‍♂️",
       "images": {
-        "main": "images/catalog/Супермен.png",
+        "main": "images/catalog/Супермен.webp",
         "gallery": [
-          "images/catalog/Супермен.png"
+          "images/catalog/Супермен.webp"
         ]
       },
       "description": {
@@ -2639,9 +2639,9 @@
       "category": "superhero",
       "emoji": "🐱",
       "images": {
-        "main": "images/catalog/Суперкот.png",
+        "main": "images/catalog/Суперкот.webp",
         "gallery": [
-          "images/catalog/Суперкот.png"
+          "images/catalog/Суперкот.webp"
         ]
       },
       "description": {
@@ -2682,9 +2682,9 @@
       "category": "cartoon",
       "emoji": "🎒",
       "images": {
-        "main": "images/catalog/Школьница.png",
+        "main": "images/catalog/Школьница.webp",
         "gallery": [
-          "images/catalog/Школьница.png"
+          "images/catalog/Школьница.webp"
         ]
       },
       "description": {
@@ -2725,10 +2725,10 @@
       "category": "animal",
       "emoji": "🐢",
       "images": {
-        "main": "images/catalog/Черепашка кр.png",
+        "main": "images/catalog/Черепашка кр.webp",
         "gallery": [
-          "images/catalog/Черепашка кр.png",
-          "images/catalog/Черепашка син.png"
+          "images/catalog/Черепашка кр.webp",
+          "images/catalog/Черепашка син.webp"
         ]
       },
       "description": {
@@ -2769,10 +2769,10 @@
       "category": "fairy-tale",
       "emoji": "🧝",
       "images": {
-        "main": "images/catalog/Эльф м.png",
+        "main": "images/catalog/Эльф м.webp",
         "gallery": [
-          "images/catalog/Эльф м.png",
-          "images/catalog/Эльф ж.png"
+          "images/catalog/Эльф м.webp",
+          "images/catalog/Эльф ж.webp"
         ]
       },
       "description": {
@@ -2816,9 +2816,9 @@
       "category": "cartoon",
       "emoji": "🦁",
       "images": {
-        "main": "images/catalog/Бравл Старс Леон.png",
+        "main": "images/catalog/Бравл Старс Леон.webp",
         "gallery": [
-          "images/catalog/Бравл Старс Леон.png"
+          "images/catalog/Бравл Старс Леон.webp"
         ]
       },
       "description": {
@@ -2859,9 +2859,9 @@
       "category": "cartoon",
       "emoji": "🐴",
       "images": {
-        "main": "images/catalog/Пеппи.png",
+        "main": "images/catalog/Пеппи.webp",
         "gallery": [
-          "images/catalog/Пеппи.png"
+          "images/catalog/Пеппи.webp"
         ]
       },
       "description": {
@@ -2902,9 +2902,9 @@
       "category": "cartoon",
       "emoji": "💜",
       "images": {
-        "main": "images/catalog/Тролли Розочка.png",
+        "main": "images/catalog/Тролли Розочка.webp",
         "gallery": [
-          "images/catalog/Тролли Розочка.png"
+          "images/catalog/Тролли Розочка.webp"
         ]
       },
       "description": {
@@ -2945,9 +2945,9 @@
       "category": "cartoon",
       "emoji": "🏎️",
       "images": {
-        "main": "images/catalog/Тачки МакКвин.png",
+        "main": "images/catalog/Тачки МакКвин.webp",
         "gallery": [
-          "images/catalog/Тачки МакКвин.png"
+          "images/catalog/Тачки МакКвин.webp"
         ]
       },
       "description": {
@@ -2993,9 +2993,9 @@
       "category": "fairy-tale",
       "emoji": "🎅",
       "images": {
-        "main": "images/catalog/Санта.jpg",
+        "main": "images/catalog/Санта.webp",
         "gallery": [
-          "images/catalog/Санта.jpg"
+          "images/catalog/Санта.webp"
         ]
       },
       "description": {
@@ -3037,9 +3037,9 @@
       "category": "cartoon",
       "emoji": "👽",
       "images": {
-        "main": "images/catalog/Амонг зеленый.jpg",
+        "main": "images/catalog/Амонг зеленый.webp",
         "gallery": [
-          "images/catalog/Амонг зеленый.jpg"
+          "images/catalog/Амонг зеленый.webp"
         ]
       },
       "description": {
@@ -3087,9 +3087,9 @@
       "category": "cartoon",
       "emoji": "👽",
       "images": {
-        "main": "images/catalog/Амонг красный.jpg",
+        "main": "images/catalog/Амонг красный.webp",
         "gallery": [
-          "images/catalog/Амонг красный.jpg"
+          "images/catalog/Амонг красный.webp"
         ]
       },
       "description": {
@@ -3134,9 +3134,9 @@
       "category": "cartoon",
       "emoji": "🔫",
       "images": {
-        "main": "images/catalog/Бравл Старс Шелли.jpg",
+        "main": "images/catalog/Бравл Старс Шелли.webp",
         "gallery": [
-          "images/catalog/Бравл Старс Шелли.jpg"
+          "images/catalog/Бравл Старс Шелли.webp"
         ]
       },
       "description": {
@@ -3181,9 +3181,9 @@
       "category": "cartoon",
       "emoji": "🕷️",
       "images": {
-        "main": "images/catalog/Гвен Стейси.png",
+        "main": "images/catalog/Гвен Стейси.webp",
         "gallery": [
-          "images/catalog/Гвен Стейси.png"
+          "images/catalog/Гвен Стейси.webp"
         ]
       },
       "description": {
@@ -3228,9 +3228,9 @@
       "category": "cartoon",
       "emoji": "🥷",
       "images": {
-        "main": "images/catalog/Ллойд ниндзяго.jpg",
+        "main": "images/catalog/Ллойд ниндзяго.webp",
         "gallery": [
-          "images/catalog/Ллойд ниндзяго.jpg"
+          "images/catalog/Ллойд ниндзяго.webp"
         ]
       },
       "description": {
@@ -3279,9 +3279,9 @@
       "category": "cartoon",
       "emoji": "💪",
       "images": {
-        "main": "images/catalog/Луиза Мадригаль.png",
+        "main": "images/catalog/Луиза Мадригаль.webp",
         "gallery": [
-          "images/catalog/Луиза Мадригаль.png"
+          "images/catalog/Луиза Мадригаль.webp"
         ]
       },
       "description": {
@@ -3322,9 +3322,9 @@
       "category": "cartoon",
       "emoji": "⛏️",
       "images": {
-        "main": "images/catalog/Майнкрафт Стив.png",
+        "main": "images/catalog/Майнкрафт Стив.webp",
         "gallery": [
-          "images/catalog/Майнкрафт Стив.png"
+          "images/catalog/Майнкрафт Стив.webp"
         ]
       },
       "description": {
@@ -3370,9 +3370,9 @@
       "category": "fantasy",
       "emoji": "🦇",
       "images": {
-        "main": "images/catalog/Малефисента.png",
+        "main": "images/catalog/Малефисента.webp",
         "gallery": [
-          "images/catalog/Малефисента.png"
+          "images/catalog/Малефисента.webp"
         ]
       },
       "description": {
@@ -3421,9 +3421,9 @@
       "category": "cartoon",
       "emoji": "🍰",
       "images": {
-        "main": "images/catalog/Май литтл пони Пинки Пай.png",
+        "main": "images/catalog/Май литтл пони Пинки Пай.webp",
         "gallery": [
-          "images/catalog/Май литтл пони Пинки Пай.png"
+          "images/catalog/Май литтл пони Пинки Пай.webp"
         ]
       },
       "description": {
@@ -3464,9 +3464,9 @@
       "category": "cartoon",
       "emoji": "🌈",
       "images": {
-        "main": "images/catalog/Май литтл пони Радуга Дэш.png",
+        "main": "images/catalog/Май литтл пони Радуга Дэш.webp",
         "gallery": [
-          "images/catalog/Май литтл пони Радуга Дэш.png"
+          "images/catalog/Май литтл пони Радуга Дэш.webp"
         ]
       },
       "description": {
@@ -3510,9 +3510,9 @@
       "category": "cartoon",
       "emoji": "🦄",
       "images": {
-        "main": "images/catalog/Май литтл пони Искорка.png",
+        "main": "images/catalog/Май литтл пони Искорка.webp",
         "gallery": [
-          "images/catalog/Май литтл пони Искорка.png"
+          "images/catalog/Май литтл пони Искорка.webp"
         ]
       },
       "description": {
@@ -3556,9 +3556,9 @@
       "category": "cartoon",
       "emoji": "⚔️",
       "images": {
-        "main": "images/catalog/Как приручить дракона Астрид.png",
+        "main": "images/catalog/Как приручить дракона Астрид.webp",
         "gallery": [
-          "images/catalog/Как приручить дракона Астрид.png"
+          "images/catalog/Как приручить дракона Астрид.webp"
         ]
       },
       "description": {
@@ -3605,9 +3605,9 @@
       "category": "cartoon",
       "emoji": "🐉",
       "images": {
-        "main": "images/catalog/Как приручить дракона Беззубик.png",
+        "main": "images/catalog/Как приручить дракона Беззубик.webp",
         "gallery": [
-          "images/catalog/Как приручить дракона Беззубик.png"
+          "images/catalog/Как приручить дракона Беззубик.webp"
         ]
       },
       "description": {
@@ -3648,9 +3648,9 @@
       "category": "cartoon",
       "emoji": "⚔️",
       "images": {
-        "main": "images/catalog/Как приручить дракона Иккинг.png",
+        "main": "images/catalog/Как приручить дракона Иккинг.webp",
         "gallery": [
-          "images/catalog/Как приручить дракона Иккинг.png"
+          "images/catalog/Как приручить дракона Иккинг.webp"
         ]
       },
       "description": {
@@ -3696,9 +3696,9 @@
       "category": "fantasy",
       "emoji": "🧙‍♀️",
       "images": {
-        "main": "images/catalog/Колдунья.jpg",
+        "main": "images/catalog/Колдунья.webp",
         "gallery": [
-          "images/catalog/Колдунья.jpg"
+          "images/catalog/Колдунья.webp"
         ]
       },
       "description": {
@@ -3743,9 +3743,9 @@
       "category": "film",
       "emoji": "🤗",
       "images": {
-        "main": "images/catalog/Хаги Ваги 1.jpg",
+        "main": "images/catalog/Хаги Ваги 1.webp",
         "gallery": [
-          "images/catalog/Хаги Ваги 1.jpg"
+          "images/catalog/Хаги Ваги 1.webp"
         ]
       },
       "description": {
@@ -3786,9 +3786,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Аллет.png",
+        "main": "images/catalog/Аллет.webp",
         "gallery": [
-          "images/catalog/Аллет.png"
+          "images/catalog/Аллет.webp"
         ]
       },
       "description": {
@@ -3829,9 +3829,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Амонг розовый.jpg",
+        "main": "images/catalog/Амонг розовый.webp",
         "gallery": [
-          "images/catalog/Амонг розовый.jpg"
+          "images/catalog/Амонг розовый.webp"
         ]
       },
       "description": {
@@ -3872,9 +3872,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Буба2.png",
+        "main": "images/catalog/Буба2.webp",
         "gallery": [
-          "images/catalog/Буба2.png"
+          "images/catalog/Буба2.webp"
         ]
       },
       "description": {
@@ -3915,9 +3915,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Бумажный дом.png",
+        "main": "images/catalog/Бумажный дом.webp",
         "gallery": [
-          "images/catalog/Бумажный дом.png"
+          "images/catalog/Бумажный дом.webp"
         ]
       },
       "description": {
@@ -3958,9 +3958,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая К-поп.png",
+        "main": "images/catalog/Ведущая К-поп.webp",
         "gallery": [
-          "images/catalog/Ведущая К-поп.png"
+          "images/catalog/Ведущая К-поп.webp"
         ]
       },
       "description": {
@@ -4001,9 +4001,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая Поп ит.png",
+        "main": "images/catalog/Ведущая Поп ит.webp",
         "gallery": [
-          "images/catalog/Ведущая Поп ит.png"
+          "images/catalog/Ведущая Поп ит.webp"
         ]
       },
       "description": {
@@ -4044,9 +4044,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая Стиляги.png",
+        "main": "images/catalog/Ведущая Стиляги.webp",
         "gallery": [
-          "images/catalog/Ведущая Стиляги.png"
+          "images/catalog/Ведущая Стиляги.webp"
         ]
       },
       "description": {
@@ -4087,9 +4087,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая серебро 1.png",
+        "main": "images/catalog/Ведущая серебро 1.webp",
         "gallery": [
-          "images/catalog/Ведущая серебро 1.png"
+          "images/catalog/Ведущая серебро 1.webp"
         ]
       },
       "description": {
@@ -4130,9 +4130,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая серебро 2.png",
+        "main": "images/catalog/Ведущая серебро 2.webp",
         "gallery": [
-          "images/catalog/Ведущая серебро 2.png"
+          "images/catalog/Ведущая серебро 2.webp"
         ]
       },
       "description": {
@@ -4173,9 +4173,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая серебро пайетка 1.png",
+        "main": "images/catalog/Ведущая серебро пайетка 1.webp",
         "gallery": [
-          "images/catalog/Ведущая серебро пайетка 1.png"
+          "images/catalog/Ведущая серебро пайетка 1.webp"
         ]
       },
       "description": {
@@ -4216,9 +4216,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая серебро пайетка 2.png",
+        "main": "images/catalog/Ведущая серебро пайетка 2.webp",
         "gallery": [
-          "images/catalog/Ведущая серебро пайетка 2.png"
+          "images/catalog/Ведущая серебро пайетка 2.webp"
         ]
       },
       "description": {
@@ -4259,9 +4259,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая современный 2.png",
+        "main": "images/catalog/Ведущая современный 2.webp",
         "gallery": [
-          "images/catalog/Ведущая современный 2.png"
+          "images/catalog/Ведущая современный 2.webp"
         ]
       },
       "description": {
@@ -4302,9 +4302,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая современный.png",
+        "main": "images/catalog/Ведущая современный.webp",
         "gallery": [
-          "images/catalog/Ведущая современный.png"
+          "images/catalog/Ведущая современный.webp"
         ]
       },
       "description": {
@@ -4345,9 +4345,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущая тик ток.png",
+        "main": "images/catalog/Ведущая тик ток.webp",
         "gallery": [
-          "images/catalog/Ведущая тик ток.png"
+          "images/catalog/Ведущая тик ток.webp"
         ]
       },
       "description": {
@@ -4388,9 +4388,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущие Мафия.png",
+        "main": "images/catalog/Ведущие Мафия.webp",
         "gallery": [
-          "images/catalog/Ведущие Мафия.png"
+          "images/catalog/Ведущие Мафия.webp"
         ]
       },
       "description": {
@@ -4431,9 +4431,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий диско женский 2.png",
+        "main": "images/catalog/Ведущий диско женский 2.webp",
         "gallery": [
-          "images/catalog/Ведущий диско женский 2.png"
+          "images/catalog/Ведущий диско женский 2.webp"
         ]
       },
       "description": {
@@ -4474,9 +4474,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий ж диско.png",
+        "main": "images/catalog/Ведущий ж диско.webp",
         "gallery": [
-          "images/catalog/Ведущий ж диско.png"
+          "images/catalog/Ведущий ж диско.webp"
         ]
       },
       "description": {
@@ -4517,9 +4517,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий м диско.jpg",
+        "main": "images/catalog/Ведущий м диско.webp",
         "gallery": [
-          "images/catalog/Ведущий м диско.jpg"
+          "images/catalog/Ведущий м диско.webp"
         ]
       },
       "description": {
@@ -4560,9 +4560,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий мультфильмы.png",
+        "main": "images/catalog/Ведущий мультфильмы.webp",
         "gallery": [
-          "images/catalog/Ведущий мультфильмы.png"
+          "images/catalog/Ведущий мультфильмы.webp"
         ]
       },
       "description": {
@@ -4603,9 +4603,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий неон.png",
+        "main": "images/catalog/Ведущий неон.webp",
         "gallery": [
-          "images/catalog/Ведущий неон.png"
+          "images/catalog/Ведущий неон.webp"
         ]
       },
       "description": {
@@ -4646,9 +4646,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий черный ж.png",
+        "main": "images/catalog/Ведущий черный ж.webp",
         "gallery": [
-          "images/catalog/Ведущий черный ж.png"
+          "images/catalog/Ведущий черный ж.webp"
         ]
       },
       "description": {
@@ -4689,9 +4689,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Ведущий черный м.png",
+        "main": "images/catalog/Ведущий черный м.webp",
         "gallery": [
-          "images/catalog/Ведущий черный м.png"
+          "images/catalog/Ведущий черный м.webp"
         ]
       },
       "description": {
@@ -4732,9 +4732,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Военный женский.png",
+        "main": "images/catalog/Военный женский.webp",
         "gallery": [
-          "images/catalog/Военный женский.png"
+          "images/catalog/Военный женский.webp"
         ]
       },
       "description": {
@@ -4775,9 +4775,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Военный мужской.png",
+        "main": "images/catalog/Военный мужской.webp",
         "gallery": [
-          "images/catalog/Военный мужской.png"
+          "images/catalog/Военный мужской.webp"
         ]
       },
       "description": {
@@ -4818,9 +4818,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Гравити Фолз Венди.png",
+        "main": "images/catalog/Гравити Фолз Венди.webp",
         "gallery": [
-          "images/catalog/Гравити Фолз Венди.png"
+          "images/catalog/Гравити Фолз Венди.webp"
         ]
       },
       "description": {
@@ -4861,9 +4861,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Гусь обнимусь.png",
+        "main": "images/catalog/Гусь обнимусь.webp",
         "gallery": [
-          "images/catalog/Гусь обнимусь.png"
+          "images/catalog/Гусь обнимусь.webp"
         ]
       },
       "description": {
@@ -4905,9 +4905,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Девочка новогодняя.png",
+        "main": "images/catalog/Девочка новогодняя.webp",
         "gallery": [
-          "images/catalog/Девочка новогодняя.png"
+          "images/catalog/Девочка новогодняя.webp"
         ]
       },
       "description": {
@@ -4948,9 +4948,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Доктор Плюшева.png",
+        "main": "images/catalog/Доктор Плюшева.webp",
         "gallery": [
-          "images/catalog/Доктор Плюшева.png"
+          "images/catalog/Доктор Плюшева.webp"
         ]
       },
       "description": {
@@ -4991,9 +4991,9 @@
       "category": "fantasy",
       "emoji": "🧙",
       "images": {
-        "main": "images/catalog/Дракулаура Монстр Хай.jpg",
+        "main": "images/catalog/Дракулаура Монстр Хай.webp",
         "gallery": [
-          "images/catalog/Дракулаура Монстр Хай.jpg"
+          "images/catalog/Дракулаура Монстр Хай.webp"
         ]
       },
       "description": {
@@ -5035,9 +5035,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Заяц белый.png",
+        "main": "images/catalog/Заяц белый.webp",
         "gallery": [
-          "images/catalog/Заяц белый.png"
+          "images/catalog/Заяц белый.webp"
         ]
       },
       "description": {
@@ -5079,9 +5079,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Заяц серый.png",
+        "main": "images/catalog/Заяц серый.webp",
         "gallery": [
-          "images/catalog/Заяц серый.png"
+          "images/catalog/Заяц серый.webp"
         ]
       },
       "description": {
@@ -5123,9 +5123,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Игра в кальмара.png",
+        "main": "images/catalog/Игра в кальмара.webp",
         "gallery": [
-          "images/catalog/Игра в кальмара.png"
+          "images/catalog/Игра в кальмара.webp"
         ]
       },
       "description": {
@@ -5166,9 +5166,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Клоун 2.png",
+        "main": "images/catalog/Клоун 2.webp",
         "gallery": [
-          "images/catalog/Клоун 2.png"
+          "images/catalog/Клоун 2.webp"
         ]
       },
       "description": {
@@ -5209,9 +5209,9 @@
       "category": "adventure",
       "emoji": "🗺️",
       "images": {
-        "main": "images/catalog/Космонавт м2.png",
+        "main": "images/catalog/Космонавт м2.webp",
         "gallery": [
-          "images/catalog/Космонавт м2.png"
+          "images/catalog/Космонавт м2.webp"
         ]
       },
       "description": {
@@ -5253,9 +5253,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Майнкрафт Ведущая женский.png",
+        "main": "images/catalog/Майнкрафт Ведущая женский.webp",
         "gallery": [
-          "images/catalog/Майнкрафт Ведущая женский.png"
+          "images/catalog/Майнкрафт Ведущая женский.webp"
         ]
       },
       "description": {
@@ -5297,9 +5297,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Майнкрафт Ведущий мужской.png",
+        "main": "images/catalog/Майнкрафт Ведущий мужской.webp",
         "gallery": [
-          "images/catalog/Майнкрафт Ведущий мужской.png"
+          "images/catalog/Майнкрафт Ведущий мужской.webp"
         ]
       },
       "description": {
@@ -5341,9 +5341,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Майнкрафт Криппер.png",
+        "main": "images/catalog/Майнкрафт Криппер.webp",
         "gallery": [
-          "images/catalog/Майнкрафт Криппер.png"
+          "images/catalog/Майнкрафт Криппер.webp"
         ]
       },
       "description": {
@@ -5384,9 +5384,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Мумия.png",
+        "main": "images/catalog/Мумия.webp",
         "gallery": [
-          "images/catalog/Мумия.png"
+          "images/catalog/Мумия.webp"
         ]
       },
       "description": {
@@ -5427,9 +5427,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/ДМ и Сн 1.png",
+        "main": "images/catalog/ДМ и Сн 1.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/ДМ и Сн 1.png"
+          "images/catalog/ДМ и Сн 1.webp"
         ]
       },
       "description": {
@@ -5470,9 +5470,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМ вип 2.png",
+        "main": "images/catalog/ДМ вип 2.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМ вип 2.png"
+          "images/catalog/ДМ вип 2.webp"
         ]
       },
       "description": {
@@ -5513,9 +5513,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМ.png",
+        "main": "images/catalog/ДМ.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМ.png"
+          "images/catalog/ДМ.webp"
         ]
       },
       "description": {
@@ -5556,9 +5556,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМвип 1.png",
+        "main": "images/catalog/ДМвип 1.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/ДМвип 1.png"
+          "images/catalog/ДМвип 1.webp"
         ]
       },
       "description": {
@@ -5599,9 +5599,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн 5.png",
+        "main": "images/catalog/Сн 5.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн 5.png"
+          "images/catalog/Сн 5.webp"
         ]
       },
       "description": {
@@ -5642,9 +5642,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн вип 1.png",
+        "main": "images/catalog/Сн вип 1.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн вип 1.png"
+          "images/catalog/Сн вип 1.webp"
         ]
       },
       "description": {
@@ -5685,9 +5685,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн вип 2.png",
+        "main": "images/catalog/Сн вип 2.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Сн вип 2.png"
+          "images/catalog/Сн вип 2.webp"
         ]
       },
       "description": {
@@ -5728,9 +5728,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Снегурочка 1.jpg",
+        "main": "images/catalog/Снегурочка 1.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Одиночки/Снегурочка 1.jpg"
+          "images/catalog/Снегурочка 1.webp"
         ]
       },
       "description": {
@@ -5771,9 +5771,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Пара Боярская .png",
+        "main": "images/catalog/Пара Боярская .webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Пара Боярская .png"
+          "images/catalog/Пара Боярская .webp"
         ]
       },
       "description": {
@@ -5814,9 +5814,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Пара бархат .png",
+        "main": "images/catalog/Пара бархат .webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Пара бархат .png"
+          "images/catalog/Пара бархат .webp"
         ]
       },
       "description": {
@@ -5857,9 +5857,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Пара стандарт.png",
+        "main": "images/catalog/Пара стандарт.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Пара стандарт.png"
+          "images/catalog/Пара стандарт.webp"
         ]
       },
       "description": {
@@ -5900,9 +5900,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/ДМ и Сн костюмы/Пара улица.JPG",
+        "main": "images/catalog/Пара улица.webp",
         "gallery": [
-          "images/catalog/Новый год/ДМ и Сн костюмы/Пара улица.JPG"
+          "images/catalog/Пара улица.webp"
         ]
       },
       "description": {
@@ -5986,9 +5986,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Лошадка.png",
+        "main": "images/catalog/Лошадка.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Лошадка.png"
+          "images/catalog/Лошадка.webp"
         ]
       },
       "description": {
@@ -6029,9 +6029,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Май литтл пони Пинки Пай.png",
+        "main": "images/catalog/Май литтл пони Пинки Пай.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Май литтл пони Пинки Пай.png"
+          "images/catalog/Май литтл пони Пинки Пай.webp"
         ]
       },
       "description": {
@@ -6158,9 +6158,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Ростовая кукла.JPG",
+        "main": "images/catalog/Ростовая кукла.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Ростовая кукла.JPG"
+          "images/catalog/Ростовая кукла.webp"
         ]
       },
       "description": {
@@ -6201,9 +6201,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Санта и Эльфы.png",
+        "main": "images/catalog/Санта и Эльфы.webp",
         "gallery": [
-          "images/catalog/Новый год/Санта и Эльфы.png"
+          "images/catalog/Санта и Эльфы.webp"
         ]
       },
       "description": {
@@ -6245,9 +6245,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Девочка.JPG",
+        "main": "images/catalog/Девочка.webp",
         "gallery": [
-          "images/catalog/Новый год/Девочка.JPG"
+          "images/catalog/Девочка.webp"
         ]
       },
       "description": {
@@ -6288,9 +6288,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Фъерк облачко 1.png",
+        "main": "images/catalog/Фъерк облачко 1.webp",
         "gallery": [
-          "images/catalog/Фъерк облачко 1.png"
+          "images/catalog/Фъерк облачко 1.webp"
         ]
       },
       "description": {
@@ -6331,9 +6331,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Эльф ж вип.png",
+        "main": "images/catalog/Эльф ж вип.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Эльф ж вип.png"
+          "images/catalog/Эльф ж вип.webp"
         ]
       },
       "description": {
@@ -6375,9 +6375,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Эльф м вип.png",
+        "main": "images/catalog/Эльф м вип.webp",
         "gallery": [
-          "images/catalog/Эльф м вип.png"
+          "images/catalog/Эльф м вип.webp"
         ]
       },
       "description": {
@@ -6463,9 +6463,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Северный мишка.png",
+        "main": "images/catalog/Северный мишка.webp",
         "gallery": [
-          "images/catalog/Новый год/Северный мишка.png"
+          "images/catalog/Северный мишка.webp"
         ]
       },
       "description": {
@@ -6506,9 +6506,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Снежинка.png",
+        "main": "images/catalog/Снежинка.webp",
         "gallery": [
-          "images/catalog/Новый год/Снежинка.png"
+          "images/catalog/Снежинка.webp"
         ]
       },
       "description": {
@@ -6549,9 +6549,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Снежная королева.png",
+        "main": "images/catalog/Снежная королева.webp",
         "gallery": [
-          "images/catalog/Снежная королева.png"
+          "images/catalog/Снежная королева.webp"
         ]
       },
       "description": {
@@ -6592,9 +6592,9 @@
       "category": "fairy-tale",
       "emoji": "🧚",
       "images": {
-        "main": "images/catalog/Новый год/Эльфы.JPG",
+        "main": "images/catalog/Эльфы.webp",
         "gallery": [
-          "images/catalog/Новый год/Эльфы.JPG"
+          "images/catalog/Эльфы.webp"
         ]
       },
       "description": {
@@ -6635,9 +6635,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Палеонтолог жен.png",
+        "main": "images/catalog/Палеонтолог жен.webp",
         "gallery": [
-          "images/catalog/Палеонтолог жен.png"
+          "images/catalog/Палеонтолог жен.webp"
         ]
       },
       "description": {
@@ -6678,9 +6678,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Палеонтолог муж.png",
+        "main": "images/catalog/Палеонтолог муж.webp",
         "gallery": [
-          "images/catalog/Палеонтолог муж.png"
+          "images/catalog/Палеонтолог муж.webp"
         ]
       },
       "description": {
@@ -6721,10 +6721,10 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Алиса и Шляпник1.png",
+        "main": "images/catalog/Алиса и Шляпник1.webp",
         "gallery": [
-          "images/catalog/Парные/Алиса и Шляпник1.png",
-          "images/catalog/Парные/Алиса и Шляпник2.png"
+          "images/catalog/Алиса и Шляпник1.webp",
+          "images/catalog/Алиса и Шляпник2.webp"
         ]
       },
       "description": {
@@ -6770,9 +6770,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Бравл старс.png",
+        "main": "images/catalog/Бравл старс.webp",
         "gallery": [
-          "images/catalog/Парные/Бравл старс.png"
+          "images/catalog/Бравл старс.webp"
         ]
       },
       "description": {
@@ -6813,9 +6813,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Ведущие 2.png",
+        "main": "images/catalog/Ведущие 2.webp",
         "gallery": [
-          "images/catalog/Парные/Ведущие 2.png"
+          "images/catalog/Ведущие 2.webp"
         ]
       },
       "description": {
@@ -6856,9 +6856,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Ведущие Майнкрафт.png",
+        "main": "images/catalog/Ведущие Майнкрафт.webp",
         "gallery": [
-          "images/catalog/Парные/Ведущие Майнкрафт.png"
+          "images/catalog/Ведущие Майнкрафт.webp"
         ]
       },
       "description": {
@@ -6899,9 +6899,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Ведущие черные.png",
+        "main": "images/catalog/Ведущие черные.webp",
         "gallery": [
-          "images/catalog/Парные/Ведущие черные.png"
+          "images/catalog/Ведущие черные.webp"
         ]
       },
       "description": {
@@ -6942,9 +6942,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Ведущие.png",
+        "main": "images/catalog/Ведущие.webp",
         "gallery": [
-          "images/catalog/Парные/Ведущие.png"
+          "images/catalog/Ведущие.webp"
         ]
       },
       "description": {
@@ -6985,10 +6985,10 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Гравити фолз.png",
+        "main": "images/catalog/Гравити фолз.webp",
         "gallery": [
-          "images/catalog/Парные/Гравити фолз.png",
-          "images/catalog/Парные/ДМ и СН 2.png"
+          "images/catalog/Гравити фолз.webp",
+          "images/catalog/ДМ и СН 2.webp"
         ]
       },
       "description": {
@@ -7029,9 +7029,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/ДМ и СН 3.png",
+        "main": "images/catalog/ДМ и СН 3.webp",
         "gallery": [
-          "images/catalog/Парные/ДМ и СН 3.png"
+          "images/catalog/ДМ и СН 3.webp"
         ]
       },
       "description": {
@@ -7072,9 +7072,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Дед Мороз и Снегурочка.JPG",
+        "main": "images/catalog/Дед Мороз и Снегурочка.webp",
         "gallery": [
-          "images/catalog/Парные/Дед Мороз и Снегурочка.JPG"
+          "images/catalog/Дед Мороз и Снегурочка.webp"
         ]
       },
       "description": {
@@ -7115,9 +7115,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Зайцы.png",
+        "main": "images/catalog/Зайцы.webp",
         "gallery": [
-          "images/catalog/Парные/Зайцы.png"
+          "images/catalog/Зайцы.webp"
         ]
       },
       "description": {
@@ -7158,9 +7158,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Как приручить дракона.png",
+        "main": "images/catalog/Как приручить дракона.webp",
         "gallery": [
-          "images/catalog/Парные/Как приручить дракона.png"
+          "images/catalog/Как приручить дракона.webp"
         ]
       },
       "description": {
@@ -7202,9 +7202,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Клоуны.png",
+        "main": "images/catalog/Клоуны.webp",
         "gallery": [
-          "images/catalog/Парные/Клоуны.png"
+          "images/catalog/Клоуны.webp"
         ]
       },
       "description": {
@@ -7245,9 +7245,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Космонавты.png",
+        "main": "images/catalog/Космонавты.webp",
         "gallery": [
-          "images/catalog/Парные/Космонавты.png"
+          "images/catalog/Космонавты.webp"
         ]
       },
       "description": {
@@ -7289,9 +7289,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Леди Баг и Супер кот.png",
+        "main": "images/catalog/Леди Баг и Супер кот.webp",
         "gallery": [
-          "images/catalog/Парные/Леди Баг и Супер кот.png"
+          "images/catalog/Леди Баг и Супер кот.webp"
         ]
       },
       "description": {
@@ -7333,9 +7333,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Май мелоди.png",
+        "main": "images/catalog/Май мелоди.webp",
         "gallery": [
-          "images/catalog/Парные/Май мелоди.png"
+          "images/catalog/Май мелоди.webp"
         ]
       },
       "description": {
@@ -7376,9 +7376,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Майнкрафт.png",
+        "main": "images/catalog/Майнкрафт.webp",
         "gallery": [
-          "images/catalog/Парные/Майнкрафт.png"
+          "images/catalog/Майнкрафт.webp"
         ]
       },
       "description": {
@@ -7419,9 +7419,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Маусы.png",
+        "main": "images/catalog/Маусы.webp",
         "gallery": [
-          "images/catalog/Парные/Маусы.png"
+          "images/catalog/Маусы.webp"
         ]
       },
       "description": {
@@ -7462,9 +7462,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Мафия.png",
+        "main": "images/catalog/Мафия.webp",
         "gallery": [
-          "images/catalog/Парные/Мафия.png"
+          "images/catalog/Мафия.webp"
         ]
       },
       "description": {
@@ -7505,9 +7505,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Палеонтологи.png",
+        "main": "images/catalog/Палеонтологи.webp",
         "gallery": [
-          "images/catalog/Парные/Палеонтологи.png"
+          "images/catalog/Палеонтологи.webp"
         ]
       },
       "description": {
@@ -7548,9 +7548,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Пауки.png",
+        "main": "images/catalog/Пауки.webp",
         "gallery": [
-          "images/catalog/Парные/Пауки.png"
+          "images/catalog/Пауки.webp"
         ]
       },
       "description": {
@@ -7591,9 +7591,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Пираты 2.png",
+        "main": "images/catalog/Пираты 2.webp",
         "gallery": [
-          "images/catalog/Парные/Пираты 2.png"
+          "images/catalog/Пираты 2.webp"
         ]
       },
       "description": {
@@ -7637,9 +7637,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Пираты1.png",
+        "main": "images/catalog/Пираты1.webp",
         "gallery": [
-          "images/catalog/Парные/Пираты1.png"
+          "images/catalog/Пираты1.webp"
         ]
       },
       "description": {
@@ -7683,9 +7683,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Скоморохи.png",
+        "main": "images/catalog/Скоморохи.webp",
         "gallery": [
-          "images/catalog/Парные/Скоморохи.png"
+          "images/catalog/Скоморохи.webp"
         ]
       },
       "description": {
@@ -7726,9 +7726,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Тролли.png",
+        "main": "images/catalog/Тролли.webp",
         "gallery": [
-          "images/catalog/Парные/Тролли.png"
+          "images/catalog/Тролли.webp"
         ]
       },
       "description": {
@@ -7769,9 +7769,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Хогвардс.png",
+        "main": "images/catalog/Хогвардс.webp",
         "gallery": [
-          "images/catalog/Парные/Хогвардс.png"
+          "images/catalog/Хогвардс.webp"
         ]
       },
       "description": {
@@ -7812,9 +7812,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Холодное сердце.png",
+        "main": "images/catalog/Холодное сердце.webp",
         "gallery": [
-          "images/catalog/Парные/Холодное сердце.png"
+          "images/catalog/Холодное сердце.webp"
         ]
       },
       "description": {
@@ -7855,9 +7855,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Черепашки.png",
+        "main": "images/catalog/Черепашки.webp",
         "gallery": [
-          "images/catalog/Парные/Черепашки.png"
+          "images/catalog/Черепашки.webp"
         ]
       },
       "description": {
@@ -7898,9 +7898,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/Эльфы вип.png",
+        "main": "images/catalog/Эльфы вип.webp",
         "gallery": [
-          "images/catalog/Парные/Эльфы вип.png"
+          "images/catalog/Эльфы вип.webp"
         ]
       },
       "description": {
@@ -7942,9 +7942,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/аддамсы.png",
+        "main": "images/catalog/аддамсы.webp",
         "gallery": [
-          "images/catalog/Парные/аддамсы.png"
+          "images/catalog/аддамсы.webp"
         ]
       },
       "description": {
@@ -7985,9 +7985,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/амонг ас.jpg",
+        "main": "images/catalog/амонг ас.webp",
         "gallery": [
-          "images/catalog/Парные/амонг ас.jpg"
+          "images/catalog/амонг ас.webp"
         ]
       },
       "description": {
@@ -8028,9 +8028,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/пони.png",
+        "main": "images/catalog/пони.webp",
         "gallery": [
-          "images/catalog/Парные/пони.png"
+          "images/catalog/пони.webp"
         ]
       },
       "description": {
@@ -8071,9 +8071,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/спящая красавица.png",
+        "main": "images/catalog/спящая красавица.webp",
         "gallery": [
-          "images/catalog/Парные/спящая красавица.png"
+          "images/catalog/спящая красавица.webp"
         ]
       },
       "description": {
@@ -8114,9 +8114,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/суперы.png",
+        "main": "images/catalog/суперы.webp",
         "gallery": [
-          "images/catalog/Парные/суперы.png"
+          "images/catalog/суперы.webp"
         ]
       },
       "description": {
@@ -8157,9 +8157,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Парные/чебурашка.png",
+        "main": "images/catalog/чебурашка.webp",
         "gallery": [
-          "images/catalog/Парные/чебурашка.png"
+          "images/catalog/чебурашка.webp"
         ]
       },
       "description": {
@@ -8200,9 +8200,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Пижама.png",
+        "main": "images/catalog/Пижама.webp",
         "gallery": [
-          "images/catalog/Пижама.png"
+          "images/catalog/Пижама.webp"
         ]
       },
       "description": {
@@ -8243,10 +8243,10 @@
       "category": "adventure",
       "emoji": "🗺️",
       "images": {
-        "main": "images/catalog/Пиратка 1.png",
+        "main": "images/catalog/Пиратка 1.webp",
         "gallery": [
-          "images/catalog/Пиратка 1.png",
-          "images/catalog/Пиратка 2.png"
+          "images/catalog/Пиратка 1.webp",
+          "images/catalog/Пиратка 2.webp"
         ]
       },
       "description": {
@@ -8290,9 +8290,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Принцесса Рапунцель.png",
+        "main": "images/catalog/Принцесса Рапунцель.webp",
         "gallery": [
-          "images/catalog/Принцесса Рапунцель.png"
+          "images/catalog/Принцесса Рапунцель.webp"
         ]
       },
       "description": {
@@ -8333,9 +8333,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Принцесса золотая.png",
+        "main": "images/catalog/Принцесса золотая.webp",
         "gallery": [
-          "images/catalog/Принцесса золотая.png"
+          "images/catalog/Принцесса золотая.webp"
         ]
       },
       "description": {
@@ -8376,9 +8376,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Радужный друг синий пайетка.jpg.png",
+        "main": "images/catalog/Радужный друг синий пайетка.jpg.webp",
         "gallery": [
-          "images/catalog/Радужный друг синий пайетка.jpg.png"
+          "images/catalog/Радужный друг синий пайетка.jpg.webp"
         ]
       },
       "description": {
@@ -8548,9 +8548,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Семейка Аддамс Венсдей.png",
+        "main": "images/catalog/Семейка Аддамс Венсдей.webp",
         "gallery": [
-          "images/catalog/Семейка Аддамс Венсдей.png"
+          "images/catalog/Семейка Аддамс Венсдей.webp"
         ]
       },
       "description": {
@@ -8591,9 +8591,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Семейка Аддамс Мартиша.png",
+        "main": "images/catalog/Семейка Аддамс Мартиша.webp",
         "gallery": [
-          "images/catalog/Семейка Аддамс Мартиша.png"
+          "images/catalog/Семейка Аддамс Мартиша.webp"
         ]
       },
       "description": {
@@ -8634,9 +8634,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Семейка Аддамс Паксли.png",
+        "main": "images/catalog/Семейка Аддамс Паксли.webp",
         "gallery": [
-          "images/catalog/Семейка Аддамс Паксли.png"
+          "images/catalog/Семейка Аддамс Паксли.webp"
         ]
       },
       "description": {
@@ -8677,9 +8677,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Семейка Аддамс Энид.png",
+        "main": "images/catalog/Семейка Аддамс Энид.webp",
         "gallery": [
-          "images/catalog/Семейка Аддамс Энид.png"
+          "images/catalog/Семейка Аддамс Энид.webp"
         ]
       },
       "description": {
@@ -8720,9 +8720,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Сладкоежка.png",
+        "main": "images/catalog/Сладкоежка.webp",
         "gallery": [
-          "images/catalog/Сладкоежка.png"
+          "images/catalog/Сладкоежка.webp"
         ]
       },
       "description": {
@@ -8763,9 +8763,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Тачки ведущая.png",
+        "main": "images/catalog/Тачки ведущая.webp",
         "gallery": [
-          "images/catalog/Тачки ведущая.png"
+          "images/catalog/Тачки ведущая.webp"
         ]
       },
       "description": {
@@ -8806,9 +8806,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Тролли Цветан.jpg",
+        "main": "images/catalog/Тролли Цветан.webp",
         "gallery": [
-          "images/catalog/Тролли Цветан.jpg"
+          "images/catalog/Тролли Цветан.webp"
         ]
       },
       "description": {
@@ -8849,9 +8849,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Ферма.png",
+        "main": "images/catalog/Ферма.webp",
         "gallery": [
-          "images/catalog/Ферма.png"
+          "images/catalog/Ферма.webp"
         ]
       },
       "description": {
@@ -8892,9 +8892,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Футбол.jpg",
+        "main": "images/catalog/Футбол.webp",
         "gallery": [
-          "images/catalog/Футбол.jpg"
+          "images/catalog/Футбол.webp"
         ]
       },
       "description": {
@@ -8935,9 +8935,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Хаги ведущая.png",
+        "main": "images/catalog/Хаги ведущая.webp",
         "gallery": [
-          "images/catalog/Хаги ведущая.png"
+          "images/catalog/Хаги ведущая.webp"
         ]
       },
       "description": {
@@ -8978,9 +8978,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Харли.jpg",
+        "main": "images/catalog/Харли.webp",
         "gallery": [
-          "images/catalog/Харли.jpg"
+          "images/catalog/Харли.webp"
         ]
       },
       "description": {
@@ -9021,9 +9021,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Хогвардс Джинни.png",
+        "main": "images/catalog/Хогвардс Джинни.webp",
         "gallery": [
-          "images/catalog/Хогвардс Джинни.png"
+          "images/catalog/Хогвардс Джинни.webp"
         ]
       },
       "description": {
@@ -9064,9 +9064,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Хогвардс Полумна.png",
+        "main": "images/catalog/Хогвардс Полумна.webp",
         "gallery": [
-          "images/catalog/Хогвардс Полумна.png"
+          "images/catalog/Хогвардс Полумна.webp"
         ]
       },
       "description": {
@@ -9107,9 +9107,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Цифровой цирк Помни.png",
+        "main": "images/catalog/Цифровой цирк Помни.webp",
         "gallery": [
-          "images/catalog/Цифровой цирк Помни.png"
+          "images/catalog/Цифровой цирк Помни.webp"
         ]
       },
       "description": {
@@ -9150,9 +9150,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Шляпник.png",
+        "main": "images/catalog/Шляпник.webp",
         "gallery": [
-          "images/catalog/Шляпник.png"
+          "images/catalog/Шляпник.webp"
         ]
       },
       "description": {
@@ -9237,9 +9237,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Парные/амонг ас.jpg",
+        "main": "images/catalog/амонг ас.webp",
         "gallery": [
-          "images/catalog/Парные/амонг ас.jpg",
+          "images/catalog/амонг ас.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -9988,9 +9988,9 @@
       "category": "entertainment",
       "emoji": "🎤",
       "images": {
-        "main": "images/catalog/Новый год/Девочка.JPG",
+        "main": "images/catalog/Девочка.webp",
         "gallery": [
-          "images/catalog/Новый год/Девочка.JPG",
+          "images/catalog/Девочка.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -10387,9 +10387,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Заяц белый.png",
+        "main": "images/catalog/Заяц белый.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Заяц белый.png",
+          "images/catalog/Заяц белый.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -10432,9 +10432,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Новый год/Дополнительные герои/Заяц серый.png",
+        "main": "images/catalog/Заяц серый.webp",
         "gallery": [
-          "images/catalog/Новый год/Дополнительные герои/Заяц серый.png",
+          "images/catalog/Заяц серый.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -11274,9 +11274,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Пиратка 2.png",
+        "main": "images/catalog/Пиратка 2.webp",
         "gallery": [
-          "images/catalog/Пиратка 2.png"
+          "images/catalog/Пиратка 2.webp"
         ]
       },
       "description": {
@@ -11541,9 +11541,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Парные/Скоморохи.png",
+        "main": "images/catalog/Скоморохи.webp",
         "gallery": [
-          "images/catalog/Парные/Скоморохи.png",
+          "images/catalog/Скоморохи.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -12070,9 +12070,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Парные/Хогвардс.png",
+        "main": "images/catalog/Хогвардс.webp",
         "gallery": [
-          "images/catalog/Парные/Хогвардс.png",
+          "images/catalog/Хогвардс.webp",
           "images/catalog/placeholder.png"
         ]
       },
@@ -12425,9 +12425,9 @@
       "category": "cartoon",
       "emoji": "🎭",
       "images": {
-        "main": "images/catalog/Новый год/Ростовая кукла.JPG",
+        "main": "images/catalog/Ростовая кукла.webp",
         "gallery": [
-          "images/catalog/Новый год/Ростовая кукла.JPG",
+          "images/catalog/Ростовая кукла.webp",
           "images/catalog/placeholder.png"
         ]
       },

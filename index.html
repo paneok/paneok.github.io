@@ -12,7 +12,8 @@
     <meta property="og:image" content="images/енот в деле.png">
     <meta property="og:url" content="https://paneok.github.io/">
     <link rel="icon" href="favicon.svg?v=20260514" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=20260823-cro-v19">
+    <link rel="preload" href="css/bundle.min.css?v=20260824-perf-v1" as="style">
+    <link rel="stylesheet" href="css/bundle.min.css?v=20260824-perf-v1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
@@ -25,26 +26,19 @@
                 <div class="nav-content">
                     <div class="logo">
                         <a href="#home" class="logo-link">
-                            <img src="images/енот в деле.png" alt="Енот в деле Logo" class="logo-img">
+                            <img src="images/енот в деле.webp" width="70" height="70" alt="Енот в деле Logo" class="logo-img">
                             <span class="logo-text">Енот в деле</span>
                         </a>
                     </div>
-                    
-                    <div class="header-geo-badge d-none-mobile">
-                        <span>📍 Санкт-Петербург и ЛО</span>
-                    </div>
-
                     <ul class="nav-menu">
                         <li><a href="#home" class="nav-link">Главная</a></li>
-                        <li><a href="#age-navigator" class="nav-link">По возрасту</a></li>
-                        <li><a href="#featured" class="nav-link">Герои и шоу</a></li>
-                        <li><a href="#pricing" class="nav-link">Цены</a></li>
-                        <li><a href="#team" class="nav-link">Команда</a></li>
-                        <li><a href="#reviews" class="nav-link">Отзывы</a></li>
-                        <li><a href="#faq" class="nav-link">FAQ</a></li>
+                        <li><a href="catalog.html#characters" class="nav-link">Персонажи</a></li>
+                        <li><a href="catalog.html#programs" class="nav-link">Программы</a></li>
+                        <li><a href="den-znaniy.html" class="nav-link nav-link-new-year">🍁 1 сентября</a></li>
                         <li><a href="#contact" class="nav-link">Контакты</a></li>
                     </ul>
 
+                    <a href="den-znaniy.html" class="mobile-holiday-btn holiday-header-btn">🍁 1 сентября</a>
                     <div class="header-contacts">
                         <a href="tel:+79944336803" class="header-phone">+7 (994) 433-68-03</a>
                         <div class="header-messengers">
@@ -57,6 +51,24 @@
             </div>
         </nav>
     </header>
+
+    <!-- Sticky Floating Age Switcher Bar (Appears on Scroll) -->
+    <div class="sticky-age-bar" id="sticky-age-bar">
+        <div class="sticky-age-inner">
+            <span class="sticky-age-label">🎈 Возраст именинника:</span>
+            <div class="sticky-age-tabs" id="sticky-age-tabs">
+                <button class="sticky-age-tab active" data-age="all">✨ Все</button>
+                <button class="sticky-age-tab" data-age="baby">👶 2–4 года</button>
+                <button class="sticky-age-tab" data-age="kids">🦸 5–7 лет</button>
+                <button class="sticky-age-tab" data-age="teens">🚀 8–12 лет</button>
+                <button class="sticky-age-tab" data-age="school">🎓 Сад/Школа</button>
+            </div>
+            <a href="#featured" class="sticky-age-cta">К программам ↓</a>
+        </div>
+    </div>
+
+    <!-- Main Content Landmark -->
+    <main id="main-content">
 
     <!-- Hero Section -->
     <section id="home" class="hero">
@@ -103,30 +115,64 @@
 
         <div class="container">
             <div class="hero-content">
+                <!-- Native Age Segmentation Ribbon (Hover & Click Responsive) -->
+                <div class="hero-age-zones">
+                    <div class="hero-age-zone active" data-age="all">
+                        <div class="hero-age-zone-title"><span class="hero-age-zone-icon">✨</span> Все программы</div>
+                        <div class="hero-age-zone-sub">Полный каталог (280+)</div>
+                    </div>
+                    <div class="hero-age-zone" data-age="baby">
+                        <div class="hero-age-zone-title"><span class="hero-age-zone-icon">👶</span> 2 – 4 года</div>
+                        <div class="hero-age-zone-sub">Первые сказки и пузыри</div>
+                    </div>
+                    <div class="hero-age-zone" data-age="kids">
+                        <div class="hero-age-zone-title"><span class="hero-age-zone-icon">🦸</span> 5 – 7 лет</div>
+                        <div class="hero-age-zone-sub">Квесты и супергерои</div>
+                    </div>
+                    <div class="hero-age-zone" data-age="teens">
+                        <div class="hero-age-zone-title"><span class="hero-age-zone-icon">🚀</span> 8 – 12 лет</div>
+                        <div class="hero-age-zone-sub">Челленджи и неон</div>
+                    </div>
+                    <div class="hero-age-zone" data-age="school">
+                        <div class="hero-age-zone-title"><span class="hero-age-zone-icon">🎓</span> Сад и Школа</div>
+                        <div class="hero-age-zone-sub">Группы 15–35 детей</div>
+                    </div>
+                </div>
+
                 <h1 class="hero-title">
                     <span class="hero-title-main">Мастерская праздников</span>
                     <span class="hero-title-sub">"Енот в деле"</span>
                 </h1>
-                <h2 class="hero-greeting" style="font-size: 1.35rem; font-weight: 700; margin-top: 0.8rem; margin-bottom: 0.8rem;">
+
+                <h2 class="hero-greeting" id="hero-dynamic-title" style="font-size: 1.3rem; font-weight: 700; margin-top: 0.6rem; margin-bottom: 0.5rem;">
                     Организация детских праздников в Санкт-Петербурге и ЛО с гарантией приезда по договору
                 </h2>
-                <p class="hero-description">
+                <p class="hero-description" id="hero-dynamic-desc">
                     Более 280 любимых героев, чистые авторские костюмы и штатные артисты с актерским образованием. Проведем яркий день рождения дома, в садике, школе или лофте!
                 </p>
-                
+
                 <div class="hero-buttons">
-                    <a href="#age-navigator" class="btn btn-primary">Подобрать программу по возрасту ↓</a>
-                    <a href="https://wa.me/79944336803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%B2%20%D0%A1%D0%9F%D0%B1" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-hero">Рассчитать в WhatsApp 💬</a>
+                    <a href="#featured" id="hero-primary-btn" class="btn btn-primary">Подобрать программу ↓</a>
+                    <a href="https://wa.me/79944336803?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%B2%20%D0%A1%D0%9F%D0%B1" id="hero-whatsapp-btn" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-hero">Рассчитать в WhatsApp 💬</a>
                 </div>
 
-                <div class="hero-trust-badge">
-                    <span>🎉 4 000+ праздников</span>
-                    <span class="trust-divider">•</span>
-                    <span>📜 Официальный договор</span>
-                    <span class="trust-divider">•</span>
-                    <span>⏱️ Дежурный дублер (от 45 мин в КАД)</span>
-                    <span class="trust-divider">•</span>
-                    <span>🚗 Выезд от 0 ₽</span>
+                <div class="hero-bullets-grid" id="hero-bullets-grid">
+                    <div class="hero-bullet-item">
+                        <span class="hero-bullet-icon">🚗</span>
+                        <span>Выезд в СПб и ЛО <strong>(0 ₽ в КАД)</strong></span>
+                    </div>
+                    <div class="hero-bullet-item">
+                        <span class="hero-bullet-icon">🎭</span>
+                        <span>Костюмы <strong>1-в-1 как на фото</strong></span>
+                    </div>
+                    <div class="hero-bullet-item">
+                        <span class="hero-bullet-icon">🎓</span>
+                        <span>Штатные артисты <strong>с медкнижками</strong></span>
+                    </div>
+                    <div class="hero-bullet-item">
+                        <span class="hero-bullet-icon">💳</span>
+                        <span>Оплата остатка <strong>после праздника</strong></span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -208,6 +254,21 @@
                     </div>
                     <span class="age-link-btn">Смотреть программы 8–12 лет →</span>
                 </a>
+
+                <!-- School and Kindergarten -->
+                <a href="catalog.html#programs" class="age-card age-card-school">
+                    <div class="age-icon-bubble">🎓</div>
+                    <span class="age-badge">Для садиков и школ</span>
+                    <h3 class="age-title">15 – 30+ детей</h3>
+                    <p class="age-desc">Официальный договор, оплата по безналу для родкомитетов, медкнижки у артистов и сценарии с удержанием внимания всего класса или группы.</p>
+                    <div class="age-hits">
+                        <span class="age-hit-tag">Выпускные</span>
+                        <span class="age-hit-tag">1 сентября</span>
+                        <span class="age-hit-tag">Новый год</span>
+                        <span class="age-hit-tag">Безнал и договор</span>
+                    </div>
+                    <span class="age-link-btn">Программы для групп и классов →</span>
+                </a>
             </div>
         </div>
     </section>
@@ -222,20 +283,23 @@
 
             <div class="featured-tabs">
                 <button class="featured-tab-btn active" data-target="all">Все хиты ✨</button>
-                <button class="featured-tab-btn" data-target="heroes">Персонажи 🦸</button>
-                <button class="featured-tab-btn" data-target="shows">Шоу-программы 💥</button>
+                <button class="featured-tab-btn" data-target="girls">Для девочек 👸</button>
+                <button class="featured-tab-btn" data-target="boys">Для мальчиков 🦸</button>
+                <button class="featured-tab-btn" data-target="babies">Малышам 👶</button>
+                <button class="featured-tab-btn" data-target="trends">Тренды 2026 🔥</button>
+                <button class="featured-tab-btn" data-target="shows">Шоу 💥</button>
             </div>
 
             <div class="featured-grid">
-                <!-- Hero 1: Человек Паук -->
-                <a href="catalog.html" class="featured-card featured-card-hero">
+                <!-- Card 1: Человек-Паук и Гвен -->
+                <a href="catalog.html" class="featured-card" data-category="boys trends">
                     <div class="featured-img-wrap">
-                        <img src="images/catalog/Гвен Стейси.png" alt="Супергерои" class="featured-img" loading="lazy">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Гвен Стейси.webp" alt="Человек-Паук и Гвен" class="featured-img" loading="lazy">
                         <span class="featured-badge">ХИТ 2026</span>
                     </div>
                     <div class="featured-content">
                         <h3 class="featured-name">Человек-Паук и Гвен</h3>
-                        <p class="featured-tagline">Акробатика, полоса препятствий и спасение мира вместе с именинником!</p>
+                        <p class="featured-tagline">Акробатика, полоса супергеройских препятствий и спасение мира!</p>
                         <div class="featured-footer">
                             <span class="featured-price">от 4 500 ₽</span>
                             <span class="featured-btn-text">Подробнее →</span>
@@ -243,15 +307,15 @@
                     </div>
                 </a>
 
-                <!-- Hero 2: Эльза -->
-                <a href="catalog.html" class="featured-card featured-card-hero">
+                <!-- Card 2: Принцесса Эльза / Аврора -->
+                <a href="catalog.html" class="featured-card" data-category="girls">
                     <div class="featured-img-wrap">
-                        <img src="images/catalog/Аврора.png" alt="Принцессы" class="featured-img" loading="lazy">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Аврора.webp" alt="Принцесса" class="featured-img" loading="lazy">
                         <span class="featured-badge">СКАЗКА</span>
                     </div>
                     <div class="featured-content">
-                        <h3 class="featured-name">Принцесса Эльза</h3>
-                        <p class="featured-tagline">Снежная магия, ледяное караоке и волшебная коронация именинницы.</p>
+                        <h3 class="featured-name">Принцессы Disney</h3>
+                        <p class="featured-tagline">Снежная магия, ледяное караоке и сказочная коронация именинницы.</p>
                         <div class="featured-footer">
                             <span class="featured-price">от 4 500 ₽</span>
                             <span class="featured-btn-text">Подробнее →</span>
@@ -259,15 +323,79 @@
                     </div>
                 </a>
 
-                <!-- Show 1: Мыльное шоу -->
-                <a href="catalog.html#programs" class="featured-card featured-card-show">
+                <!-- Card 3: Барби Модница -->
+                <a href="catalog.html" class="featured-card" data-category="girls trends">
+                    <div class="featured-img-wrap">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Барби.webp" alt="Барби" class="featured-img" loading="lazy">
+                        <span class="featured-badge">ТРЕНД</span>
+                    </div>
+                    <div class="featured-content">
+                        <h3 class="featured-name">Барби Модница</h3>
+                        <p class="featured-tagline">Розовый подиум, модный показ, блеск-тату и стильные танцевальные баттлы.</p>
+                        <div class="featured-footer">
+                            <span class="featured-price">от 4 500 ₽</span>
+                            <span class="featured-btn-text">Подробнее →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 4: Brawl Stars Леон -->
+                <a href="catalog.html" class="featured-card" data-category="boys trends">
+                    <div class="featured-img-wrap">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Бравл Старс Леон.webp" alt="Brawl Stars" class="featured-img" loading="lazy">
+                        <span class="featured-badge">ИГРОВОЙ ХИТ</span>
+                    </div>
+                    <div class="featured-content">
+                        <h3 class="featured-name">Brawl Stars & Roblox</h3>
+                        <p class="featured-tagline">Захват кристаллов, лазерные испытания и суперспособности в реальности.</p>
+                        <div class="featured-footer">
+                            <span class="featured-price">от 4 500 ₽</span>
+                            <span class="featured-btn-text">Подробнее →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 5: Волшебная Единорожка -->
+                <a href="catalog.html" class="featured-card" data-category="girls babies">
+                    <div class="featured-img-wrap">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Единорожка вип.webp" alt="Единорожка" class="featured-img" loading="lazy">
+                        <span class="featured-badge">VIP ОБРАЗ</span>
+                    </div>
+                    <div class="featured-content">
+                        <h3 class="featured-name">Единорожка VIP</h3>
+                        <p class="featured-tagline">Радужные облака, нежные игры, блестки и сказочные поздравления.</p>
+                        <div class="featured-footer">
+                            <span class="featured-price">от 4 500 ₽</span>
+                            <span class="featured-btn-text">Подробнее →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 6: Три кота (Карамелька) -->
+                <a href="catalog.html" class="featured-card" data-category="babies">
+                    <div class="featured-img-wrap">
+                        <img width="400" height="500" loading="lazy" decoding="async" src="images/catalog/Три кота Карамелька.webp" alt="Три кота" class="featured-img" loading="lazy">
+                        <span class="featured-badge">2–5 ЛЕТ</span>
+                    </div>
+                    <div class="featured-content">
+                        <h3 class="featured-name">Три кота (Карамелька)</h3>
+                        <p class="featured-tagline">Миу-миу-миу! Добрые игры, безопасный реквизит и фигурки из шариков всем детям.</p>
+                        <div class="featured-footer">
+                            <span class="featured-price">от 4 500 ₽</span>
+                            <span class="featured-btn-text">Подробнее →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 7: Мыльное шоу -->
+                <a href="catalog.html#programs" class="featured-card" data-category="shows">
                     <div class="featured-img-wrap">
                         <img src="images/fotoprazdnik/12.jpg" alt="Мыльное шоу" class="featured-img" loading="lazy">
                         <span class="featured-badge">ВАУ-ЭФФЕКТ</span>
                     </div>
                     <div class="featured-content">
                         <h3 class="featured-name">Гигантские мыльные пузыри</h3>
-                        <p class="featured-tagline">Огненные, дымные пузыри и погружение каждого ребенка внутрь мега-пузыря!</p>
+                        <p class="featured-tagline">Огненные и дымные трюки, пузыри-гиганты и погружение каждого ребенка внутрь!</p>
                         <div class="featured-footer">
                             <span class="featured-price">от 5 500 ₽</span>
                             <span class="featured-btn-text">Подробнее →</span>
@@ -275,15 +403,15 @@
                     </div>
                 </a>
 
-                <!-- Show 2: Бумажное шоу -->
-                <a href="catalog.html#programs" class="featured-card featured-card-show">
+                <!-- Card 8: Бумажное шоу -->
+                <a href="catalog.html#programs" class="featured-card" data-category="shows">
                     <div class="featured-img-wrap">
                         <img src="images/fotoprazdnik/15.jpg" alt="Бумажная дискотека" class="featured-img" loading="lazy">
                         <span class="featured-badge">ДИСКОТЕКА</span>
                     </div>
                     <div class="featured-content">
-                        <h3 class="featured-name">Белоснежное бумажное шоу</h3>
-                        <p class="featured-tagline">Килограммы мягкой серебряной и белой бумаги, мощная пушка и безудержный драйв.</p>
+                        <h3 class="featured-name">Белоснежная бумажная дискотека</h3>
+                        <p class="featured-tagline">Килограммы мягкой серебряной бумаги, мощная пушка и безудержный драйв.</p>
                         <div class="featured-footer">
                             <span class="featured-price">от 7 500 ₽</span>
                             <span class="featured-btn-text">Подробнее →</span>
@@ -317,7 +445,7 @@
                     <div class="pricing-header">
                         <span class="pricing-duration">⏱️ 1 час программы</span>
                         <h3 class="pricing-title">«Экспресс»</h3>
-                        <p class="pricing-desc">Идеально для компактного праздника дома, в детском саду или кафе</p>
+                        <p class="pricing-desc">Идеально для квартиры, детского сада или кафе <span style="display:inline-block; margin-top: 4px; font-size: 0.78rem; background: #e0f2fe; color: #0284c7; padding: 2px 8px; border-radius: 6px; font-weight: 700;">🏠 От 15 м²</span></p>
                         <div class="pricing-price-wrap">
                             <span class="pricing-from">от</span>
                             <span class="pricing-price">4 500</span>
@@ -355,7 +483,7 @@
                     <div class="pricing-header">
                         <span class="pricing-duration">⏱️ 1.5 – 2 часа программы</span>
                         <h3 class="pricing-title">«Любимый праздник»</h3>
-                        <p class="pricing-desc">Максимум эмоций: полноценный квест с элементами шоу и подарками</p>
+                        <p class="pricing-desc">Максимум эмоций: полноценный квест с элементами шоу и подарками <span style="display:inline-block; margin-top: 4px; font-size: 0.78rem; background: #ede9fe; color: #7c3aed; padding: 2px 8px; border-radius: 6px; font-weight: 700;">🏠 От 15 м²</span></p>
                         <div class="pricing-price-wrap">
                             <span class="pricing-from">от</span>
                             <span class="pricing-price">8 900</span>
@@ -432,6 +560,33 @@
                     <strong>Фиксируем точную стоимость в договоре.</strong> Бесплатный выезд в пределах КАД СПб. Никаких скрытых доплат за габаритный реквизит и парковку.
                 </p>
             </div>
+
+            <!-- Enot vs Avito Comparison -->
+            <div class="pricing-comparison-box">
+                <h3 class="comparison-header-title">Почему родители СПб выбирают «Енот в деле», а не случайных аниматоров с Авито</h3>
+                <div class="comparison-cols">
+                    <div class="comparison-col comparison-col-bad">
+                        <h4 class="comparison-col-title">❌ Частник с Авито (3 000 ₽)</h4>
+                        <ul class="comparison-list comparison-list-bad">
+                            <li>✕ Случайный студент без педагогического опыта</li>
+                            <li>✕ Дешевый полиэстеровый костюм, мятый и с запахом</li>
+                            <li>✕ Хрипящая слабая колонка, которую не слышно в зале</li>
+                            <li>✕ Риск опоздания или неявки (нет подстраховки)</li>
+                            <li>✕ Нет договора — доплаты и сюрпризы в день праздника</li>
+                        </ul>
+                    </div>
+                    <div class="comparison-col comparison-col-good">
+                        <h4 class="comparison-col-title">✅ Мастерская «Енот в деле» (от 4 500 ₽)</h4>
+                        <ul class="comparison-list comparison-list-good">
+                            <li>✓ Штатные артисты с актерским образованием и медкнижками</li>
+                            <li>✓ Премиум-костюмы 1-в-1 как на фото, паровая чистка после каждого выезда</li>
+                            <li>✓ Профессиональная саунд-система и микрофоны</li>
+                            <li>✓ Дежурный дублер: гарантированная замена от 45 мин при форс-мажоре</li>
+                            <li>✓ Официальный договор, фиксированная цена и оплата после программы</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -449,7 +604,7 @@
                         <div class="team-member-card" data-member-id="1" data-name="Паша" data-video="" data-quote="«Дети тонко чувствуют фальшь. Когда ты сам искренне веришь в сказку, они верят вместе с тобой!»" data-superpower="Умение найти общий язык с кем угодно за 15 секунд" data-roles="Человек-паук, Гарри Поттер, Ведущий квестов">
                             <div class="avatar-circle-wrapper">
                                 <div class="avatar-circle">
-                                    <img src="images/team/pasha.png" alt="Паша — ведущий аниматор" class="avatar-photo" loading="lazy">
+                                    <img width="300" height="400" loading="lazy" decoding="async" src="images/team/pasha.webp" alt="Паша — ведущий аниматор" class="avatar-photo" loading="lazy">
                                     <div class="avatar-play-hint"><div class="avatar-play-hint-icon">▶</div></div>
                                 </div>
                                 <span class="avatar-badge-emoji" title="Ведущий аниматор">🦸‍♂️</span>
@@ -464,7 +619,7 @@
                         <div class="team-member-card" data-member-id="2" data-name="Алина" data-video="" data-quote="«Самое лучшее в нашей работе — видеть, как детские глазки светятся искренним восторгом и верой в чудо!»" data-superpower="Потрясающий вокал и создание волшебной бури из пузырей" data-roles="Эльза, Симка, Куколка LOL">
                             <div class="avatar-circle-wrapper">
                                 <div class="avatar-circle">
-                                    <img src="images/team/alina.png" alt="Алина — актриса, ведущая шоу" class="avatar-photo" loading="lazy">
+                                    <img width="300" height="400" loading="lazy" decoding="async" src="images/team/alina.webp" alt="Алина — актриса, ведущая шоу" class="avatar-photo" loading="lazy">
                                     <div class="avatar-play-hint"><div class="avatar-play-hint-icon">▶</div></div>
                                 </div>
                                 <span class="avatar-badge-emoji" title="Актриса, ведущая шоу">👸</span>
@@ -479,7 +634,7 @@
                         <div class="team-member-card" data-member-id="3" data-name="Данил" data-video="" data-quote="«Праздник — это интерактивный театр, где каждый ребенок является главным героем!»" data-superpower="Умопомрачительный брейк-данс в тяжелых костюмах Роботов" data-roles="Трансформер Бамблби, Нолик, Пират Флинт">
                             <div class="avatar-circle-wrapper">
                                 <div class="avatar-circle">
-                                    <img src="images/team/danil.png" alt="Данил — ведущий шоу и квестов" class="avatar-photo" loading="lazy">
+                                    <img width="300" height="400" loading="lazy" decoding="async" src="images/team/danil.webp" alt="Данил — ведущий шоу и квестов" class="avatar-photo" loading="lazy">
                                     <div class="avatar-play-hint"><div class="avatar-play-hint-icon">▶</div></div>
                                 </div>
                                 <span class="avatar-badge-emoji" title="Ведущий шоу и квестов">🤖</span>
@@ -494,7 +649,7 @@
                         <div class="team-member-card" data-member-id="4" data-name="Маша" data-video="" data-quote="«Мы создаем не просто праздники, а семейные воспоминания, которые останутся с вами на всю жизнь»" data-superpower="Организация безумных и масштабных бумажных дискотек" data-roles="Основатель, Ведущая, Фея Динь-Динь">
                             <div class="avatar-circle-wrapper">
                                 <div class="avatar-circle">
-                                    <img src="images/team/masha.png" alt="Маша — основатель, шеф-аниматор" class="avatar-photo" loading="lazy">
+                                    <img width="300" height="400" loading="lazy" decoding="async" src="images/team/masha.webp" alt="Маша — основатель, шеф-аниматор" class="avatar-photo" loading="lazy">
                                     <div class="avatar-play-hint"><div class="avatar-play-hint-icon">▶</div></div>
                                 </div>
                                 <span class="avatar-badge-emoji" title="Основатель, шеф-аниматор">🧚‍♀️</span>
@@ -624,7 +779,7 @@
                     <div class="closed-cover-leather">
                         <div class="closed-cover-decor-corners"></div>
                         <div class="closed-cover-emboss">
-                            <img src="енот/любит.png" alt="Влюбленный енот" class="diary-embossed-badge">
+                            <img width="74" height="74" loading="lazy" decoding="async" src="енот/любит.webp" alt="Влюбленный енот" class="diary-embossed-badge">
                             <h3 class="closed-cover-title font-handwritten">Личный дневник<br>Шеф-Енота</h3>
                             <p class="closed-cover-subtitle">Секреты создания идеальных праздников ✨</p>
                             <button class="btn-open-diary btn btn-primary">
@@ -707,7 +862,7 @@
                                 <div class="entry-media">
                                     <div class="polaroid-photo">
                                         <div class="polaroid-image-placeholder color-pink">
-                                            <img src="енот/праздничный список.png" alt="Енот со списком" class="raccoon-diary-reaction">
+                                            <img width="74" height="74" loading="lazy" decoding="async" src="енот/праздничный список.webp" alt="Енот со списком" class="raccoon-diary-reaction">
                                         </div>
                                         <p class="polaroid-caption font-handwritten">Утренний инструктаж! 📋</p>
                                     </div>
@@ -729,7 +884,7 @@
                                 <div class="entry-media">
                                     <div class="polaroid-photo">
                                         <div class="polaroid-image-placeholder color-blue">
-                                            <img src="енот/в очках.png" alt="Енот на связи" class="raccoon-diary-reaction">
+                                            <img src="енот/подмигивает.webp" alt="Енот на связи" class="raccoon-diary-reaction" width="160" height="160" loading="lazy" decoding="async">
                                         </div>
                                         <p class="polaroid-caption font-handwritten">Контроль на высоте! 📱</p>
                                     </div>
@@ -751,7 +906,7 @@
                                 <div class="entry-media">
                                     <div class="polaroid-photo">
                                         <div class="polaroid-image-placeholder color-yellow">
-                                            <img src="енот/радостный.png" alt="Счастливый енот" class="raccoon-diary-reaction">
+                                            <img src="енот/смеется.webp" alt="Счастливый енот" class="raccoon-diary-reaction" width="160" height="160" loading="lazy" decoding="async">
                                         </div>
                                         <p class="polaroid-caption font-handwritten">Чистый восторг! ✨</p>
                                     </div>
@@ -773,7 +928,7 @@
                                 <div class="entry-media">
                                     <div class="polaroid-photo">
                                         <div class="polaroid-image-placeholder color-purple">
-                                            <img src="енот/любит.png" alt="Енот с любовью" class="raccoon-diary-reaction">
+                                            <img width="74" height="74" loading="lazy" decoding="async" src="енот/любит.webp" alt="Енот с любовью" class="raccoon-diary-reaction">
                                         </div>
                                         <p class="polaroid-caption font-handwritten">С любовью, Шеф-Енот! ❤️</p>
                                     </div>
@@ -1059,6 +1214,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -1092,7 +1248,7 @@
     </footer>
 
     <!-- Премиальный Лайтбокс (Lightbox Modal) -->
-    <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" inert>
         <div class="lightbox-backdrop"></div>
         <button class="lightbox-close-btn" aria-label="Закрыть просмотр">×</button>
         <button class="lightbox-nav-btn lightbox-prev-btn" aria-label="Предыдущее фото">‹</button>
@@ -1113,6 +1269,7 @@
     <script src="js/particles-config.js?v=20260823-cro-v19"></script>
     <script src="js/parallax.js?v=20260823-cro-v19"></script>
     <script src="js/quiz-faq.js?v=20260823-cro-v19"></script>
-    <script src="script.js?v=20260823-cro-v19"></script>
+    <script src="js/age-adaptive.js?v=20260823-adaptive-v1"></script>
+    <script src="script.js?v=20260824-mobile-header-v4"></script>
 </body>
 </html>

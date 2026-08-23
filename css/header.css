@@ -16,7 +16,7 @@
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     animation: header-slide-down 0.5s ease;
-    transition: background 0.3s ease, box-shadow 0.3s ease;
+    transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
     user-select: none;
 }
 
@@ -154,6 +154,10 @@
 .nav-link-new-year::after,
 .nav-item-new-year::after { display: none; }
 
+.mobile-holiday-btn {
+    display: none;
+}
+
 .nav-location-badge {
     display: none;
 }
@@ -263,43 +267,86 @@
 }
 
 @media (max-width: 900px) {
+    .header {
+        height: 60px;
+    }
+
     .nav-content,
     .header.scrolled .nav-content {
         display: flex;
-        min-height: 54px;
-        gap: 0;
+        min-height: 60px;
+        height: 60px;
+        gap: 8px;
     }
 
     .logo,
-    .logo-link { height: 54px; }
-    .logo-link { padding-left: 62px; }
+    .logo-link { height: 60px; }
+    .logo {
+        min-width: 0;
+        margin-right: 0;
+    }
+    .logo-link { padding-left: 72px; }
 
     .logo-img,
     .header.scrolled .logo-img {
-        top: -4px;
-        width: 68px;
-        height: 68px;
+        top: 0;
+        left: -12px;
+        width: 82px;
+        height: 82px;
+        transition: transform 0.3s ease;
     }
 
-    .logo-text { font-size: 1rem; }
+    .header.header-hidden .logo-img {
+        transform: translateY(60px);
+    }
+
+    .logo-text { font-size: 0.94rem; }
 
     .header-contacts {
-        display: flex;
+        display: none;
+    }
+
+    .mobile-holiday-btn {
+        position: relative;
+        z-index: 6;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 36px;
+        padding: 0.38rem 0.78rem;
         margin-left: auto;
+        flex: 0 0 auto;
+        color: #fff;
+        font-size: 0.76rem;
+        font-weight: 800;
+        line-height: 1;
+        text-decoration: none;
+        white-space: nowrap;
+        background: linear-gradient(45deg, var(--primary-color), var(--accent-color), var(--secondary-color));
+        background-size: 400% 400%;
+        border: 2px solid rgba(255, 255, 255, 0.8);
+        border-radius: 999px;
+        box-shadow: 0 5px 16px rgba(124, 58, 237, 0.3);
+        animation: shimmer 3s ease-in-out infinite;
     }
 
     .nav-menu:not(.active) { display: none; }
 
-    .nav-menu.active {
+    .header .nav-menu.active {
         display: flex;
         flex-direction: column;
         position: absolute;
-        top: 100%;
+        top: 64px;
         left: 0;
         right: 0;
         padding: 1rem;
         background: rgba(255, 255, 255, .98);
         box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+    }
+
+    .header .nav-menu.active .nav-link-new-year,
+    .header .nav-menu.active .nav-item-new-year {
+        display: none;
     }
 
     .header-messenger {
@@ -314,6 +361,12 @@
 
     .mobile-menu-btn {
         display: inline-flex !important;
-        margin-left: 0.3rem;
+        margin-left: 0;
+        flex: 0 0 44px;
     }
+}
+
+@media (max-width: 370px) {
+    .logo-text { display: none; }
+    .logo-link { width: 72px; padding-left: 72px; }
 }

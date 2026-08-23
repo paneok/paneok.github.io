@@ -2,6 +2,53 @@
    SHARED UI COMPONENTS & BUTTONS
    ========================================================================== */
 
+/* Statistics Section */
+.stats-section {
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+    padding: 2.8rem 0;
+    position: relative;
+    z-index: 10;
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+.stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    padding: 22px 14px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+.stat-number {
+    font-size: 2.3rem;
+    font-weight: 900;
+    color: #fef08a;
+    line-height: 1.1;
+    margin-bottom: 6px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+.stat-label {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.35;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+@media (max-width: 900px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .stat-number {
+        font-size: 1.8rem;
+    }
+}
+
 /* Universal Button Base */
 .btn {
     display: inline-flex;
@@ -76,6 +123,15 @@
     0% { background-position: 0% 50%; }
     50% { background-position: 100% 50%; }
     100% { background-position: 0% 50%; }
+}
+
+@media (max-width: 600px) {
+    .home-presentation-page .btn.btn-secondary {
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+        justify-content: center;
+    }
 }
 
 /* Section Header Base */
