@@ -205,32 +205,6 @@ function initAgeAdaptive() {
         });
     });
 
-    // Attach Click Handlers to Sticky Bar Tabs
-    document.querySelectorAll('.sticky-age-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-            const ageKey = tab.getAttribute('data-age');
-            setAgeProfile(ageKey, { save: true, filterCards: true });
-        });
-    });
-
-    // Sticky Bar Visibility on Scroll
-    const stickyBar = document.getElementById('sticky-age-bar');
-    const heroSection = document.getElementById('home');
-
-    if (stickyBar && heroSection) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) {
-                    stickyBar.classList.add('is-visible');
-                } else {
-                    stickyBar.classList.remove('is-visible');
-                }
-            });
-        }, { threshold: 0.1 });
-
-        observer.observe(heroSection);
-    }
-
     // Initial Age Load (from URL parameter or SessionStorage)
     const urlParams = new URLSearchParams(window.location.search);
     const urlAge = urlParams.get('age');
