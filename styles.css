@@ -6,9 +6,16 @@
 @import url('css/tokens.css');
 @import url('css/header.css');
 @import url('css/hero.css');
+@import url('css/age-filter.css');
+@import url('css/featured-programs.css');
+@import url('css/pricing.css');
 @import url('css/components.css');
 @import url('css/team.css');
-@import url('css/catalog.css');
+@import url('css/values-guarantees.css');
 @import url('css/diary.css');
 @import url('css/carousel.css');
+@import url('css/reviews.css');
+@import url('css/quiz.css');
+@import url('css/faq.css');
+@import url('css/catalog.css');
 @import url('css/contact.css');

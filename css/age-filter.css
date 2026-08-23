@@ -1,0 +1,140 @@
+/* ==========================================================================
+   AGE NAVIGATOR SECTION (Быстрый выбор по возрасту ребенка)
+   ========================================================================== */
+
+.age-navigator-section {
+    padding: 70px 0 60px;
+    background: #ffffff;
+    position: relative;
+}
+
+.age-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.age-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 32px 24px;
+    border: 2px solid #f1f5f9;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.age-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: var(--age-color, #7c3aed);
+    opacity: 0.8;
+}
+
+.age-card-baby { --age-color: #ec4899; }
+.age-card-kids { --age-color: #7c3aed; }
+.age-card-teens { --age-color: #0284c7; }
+
+.age-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--age-color);
+    box-shadow: 0 16px 36px rgba(124, 58, 237, 0.14);
+}
+
+.age-icon-bubble {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.age-card:hover .age-icon-bubble {
+    transform: scale(1.1) rotate(6deg);
+}
+
+.age-badge {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: var(--age-color);
+    background: rgba(124, 58, 237, 0.08);
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.age-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1e1b4b;
+    margin-bottom: 10px;
+}
+
+.age-desc {
+    font-size: 0.92rem;
+    color: #64748b;
+    line-height: 1.5;
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+.age-hits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.age-hit-tag {
+    font-size: 0.78rem;
+    font-weight: 600;
+    background: #f1f5f9;
+    color: #334155;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+}
+
+.age-link-btn {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--age-color);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: transform 0.2s ease;
+}
+
+.age-card:hover .age-link-btn {
+    transform: translateX(4px);
+}
+
+@media (max-width: 900px) {
+    .age-grid {
+        grid-template-columns: 1fr;
+        max-width: 440px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

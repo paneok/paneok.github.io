@@ -1,0 +1,277 @@
+/* ==========================================================================
+   PRICING & PACKAGES SECTION
+   ========================================================================== */
+
+.pricing-section {
+    padding: 90px 0;
+    background: linear-gradient(180deg, #f8f6ff 0%, #ffffff 50%, #fdfbff 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+    align-items: stretch;
+}
+
+.pricing-card {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px 32px 36px;
+    box-shadow: 0 12px 35px rgba(124, 58, 237, 0.07);
+    border: 1px solid rgba(124, 58, 237, 0.1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(124, 58, 237, 0.16);
+}
+
+/* Featured / Popular Package */
+.pricing-card.is-popular {
+    border: 2px solid #7c3aed;
+    box-shadow: 0 16px 45px rgba(124, 58, 237, 0.18);
+    transform: scale(1.03);
+    background: linear-gradient(180deg, #ffffff 0%, #faf7ff 100%);
+}
+
+.pricing-card.is-popular:hover {
+    transform: scale(1.03) translateY(-8px);
+}
+
+.pricing-badge-popular {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 0.35rem 1.2rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
+    white-space: nowrap;
+}
+
+.pricing-badge-vip {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 0.35rem 1.2rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    white-space: nowrap;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px dashed rgba(124, 58, 237, 0.15);
+}
+
+.pricing-duration {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #7c3aed;
+    background: rgba(124, 58, 237, 0.08);
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.pricing-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1e1b4b;
+    margin-bottom: 8px;
+}
+
+.pricing-desc {
+    font-size: 0.92rem;
+    color: #64748b;
+    line-height: 1.45;
+}
+
+.pricing-price-wrap {
+    margin-top: 16px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+}
+
+.pricing-from {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.pricing-price {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #1e1b4b;
+}
+
+.pricing-card.is-popular .pricing-price {
+    color: #7c3aed;
+}
+
+.pricing-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-grow: 1;
+}
+
+.pricing-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: #334155;
+    line-height: 1.45;
+}
+
+.pricing-check-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #dcfce7;
+    color: #16a34a;
+    font-size: 0.85rem;
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.pricing-card.is-popular .pricing-check-icon {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.pricing-cta {
+    width: 100%;
+    padding: 0.95rem 1.4rem;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-cta-secondary {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.pricing-cta-secondary:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+    transform: translateY(-2px);
+}
+
+.pricing-cta-primary {
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
+
+.pricing-cta-primary:hover {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+    box-shadow: 0 12px 28px rgba(124, 58, 237, 0.5);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.pricing-cta-vip {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35);
+}
+
+.pricing-cta-vip:hover {
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    box-shadow: 0 12px 28px rgba(245, 158, 11, 0.5);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Guarantee bar below pricing */
+.pricing-guarantee-bar {
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(124, 58, 237, 0.12);
+    border-radius: 18px;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.pricing-guarantee-icon {
+    font-size: 1.8rem;
+    flex-shrink: 0;
+}
+
+.pricing-guarantee-text {
+    font-size: 0.95rem;
+    color: #475569;
+    font-weight: 600;
+    margin: 0;
+}
+
+.pricing-guarantee-text strong {
+    color: #1e1b4b;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 36px;
+    }
+
+    .pricing-card.is-popular {
+        transform: none;
+    }
+
+    .pricing-card.is-popular:hover {
+        transform: translateY(-6px);
+    }
+}

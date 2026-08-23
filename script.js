@@ -513,62 +513,52 @@ function animateCounter(element, target, duration = 2000) {
     let startTimestamp = null;
     const start = 0;
 
-    // Поддержка дробных чисел (например "8.7 года" -> 8.7)
-    const isFloat = target.includes('.') && !isNaN(parseFloat(target));
-    const matches = target.match(isFloat ? /\d+\.\d+/ : /\d+/);
+    // Поддержка чисел с пробелами тысячных разрядов (например "4 000+" -> "4000+")
+    const sanitizedTarget = target.replace(/(\d)\s+(\d)/g, '$1$2').trim();
+    const isFloat = sanitizedTarget.includes('.') && !isNaN(parseFloat(sanitizedTarget));
+    const matches = sanitizedTarget.match(isFloat ? /\d+\.\d+/ : /\d+/);
     if (!matches) {
         element.textContent = target;
         return;
     }
 
-    const numericTarget = isFloat ? parseFloat(matches[0]) : parseInt(matches[0]);
-    const suffix = target.replace(isFloat ? /\d+\.\d+/g : /\d+/g, '').trim();
+    const numericTarget = isFloat ? parseFloat(matches[0]) : parseInt(matches[0], 10);
+    const suffix = sanitizedTarget.replace(matches[0], '').trim();
 
     // Определяем шаг инкремента для оптимизации больших чисел
     const getIncrement = (current, target) => {
         const remaining = target - current;
-
-        // Для больших чисел используем крупные шаги
-        if (remaining > 1000) return 100; // Считаем сотнями
-        if (remaining > 100) return 10;   // Считаем десятками
-        if (remaining > 10) return 5;     // Считаем пятёрками
-        return 1;                          // В конце считаем по единице
+        if (remaining > 1000) return 100;
+        if (remaining > 100) return 10;
+        if (remaining > 10) return 5;
+        return 1;
     };
 
     const step = (timestamp) => {
         if (!startTimestamp) startTimestamp = timestamp;
         const progress = Math.min((timestamp - startTimestamp) / duration, 1);
 
-        // Вычисляем текущее значение
         let current = progress * (numericTarget - start) + start;
 
         if (isFloat) {
             current = Math.min(current, numericTarget);
             const formattedCurrent = current.toFixed(1);
-            if (suffix) {
-                element.textContent = formattedCurrent + ' ' + suffix;
-            } else {
-                element.textContent = formattedCurrent;
-            }
+            element.textContent = (formattedCurrent + (suffix ? ' ' + suffix : '')).trim();
         } else {
             let currentInt = Math.floor(current);
-            // Округляем до ближайшего шага для плавности
             if (currentInt < numericTarget) {
                 const increment = getIncrement(currentInt, numericTarget);
                 currentInt = Math.floor(currentInt / increment) * increment;
             }
 
-            if (suffix) {
-                element.textContent = currentInt + ' ' + suffix;
-            } else {
-                element.textContent = currentInt.toLocaleString();
-            }
+            const formattedInt = currentInt.toLocaleString('ru-RU');
+            element.textContent = (formattedInt + (suffix ? (suffix === '%' || suffix === '+' ? suffix : ' ' + suffix) : '')).trim();
         }
 
         if (progress < 1) {
             window.requestAnimationFrame(step);
         } else {
-            element.textContent = target; // Устанавливаем финальное значение
+            element.textContent = target; // Устанавливаем точное финальное значение
         }
     };
     window.requestAnimationFrame(step);
