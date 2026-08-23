@@ -85,6 +85,32 @@
     box-shadow: 0 15px 35px rgba(255, 208, 0, 0.55);
 }
 
+/* VK Branded Hero Button */
+.btn-vk-hero {
+    background: linear-gradient(135deg, #0077ff 0%, #0056d6 100%) !important;
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    box-shadow: 0 10px 25px rgba(0, 119, 255, 0.45) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+}
+
+.btn-vk-hero:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.65) !important;
+    background: linear-gradient(135deg, #1a85ff 0%, #0062eb 100%) !important;
+}
+
+.btn-vk-icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
 /* Secondary White Glassmorphism Button */
 .btn-secondary {
     background: rgba(255, 255, 255, 0.95);
@@ -340,5 +366,161 @@
     .page-decor-raccoon {
         width: 90px;
         opacity: 0.14;
+    }
+}
+
+/* ==========================================================================
+   FLOATING MULTI-MESSENGER ACTION WIDGET (FAB)
+   ========================================================================== */
+.fab-messenger-widget {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fab-main-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7c3aed 0%, #d946ef 100%);
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+}
+
+.fab-main-btn::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    border: 2px solid rgba(217, 70, 239, 0.5);
+    animation: fabPulse 2s infinite;
+}
+
+@keyframes fabPulse {
+    0% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.15); opacity: 0; }
+    100% { transform: scale(1); opacity: 0; }
+}
+
+.fab-main-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 14px 36px rgba(124, 58, 237, 0.6);
+}
+
+.fab-icon-chat {
+    font-size: 1.6rem;
+    line-height: 1;
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.fab-icon-close {
+    position: absolute;
+    font-size: 1.4rem;
+    font-weight: 800;
+    line-height: 1;
+    opacity: 0;
+    transform: rotate(-90deg) scale(0.5);
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.fab-messenger-widget.is-open .fab-icon-chat {
+    opacity: 0;
+    transform: rotate(90deg) scale(0.5);
+}
+
+.fab-messenger-widget.is-open .fab-icon-close {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.fab-messenger-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(20px) scale(0.8);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+
+.fab-messenger-widget.is-open .fab-messenger-menu {
+    pointer-events: auto;
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.fab-item {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    position: relative;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fab-item:hover {
+    transform: scale(1.12);
+}
+
+.fab-vk { background: linear-gradient(135deg, #0077ff 0%, #0055d4 100%); }
+.fab-telegram { background: linear-gradient(135deg, #229ed9 0%, #1789c4 100%); }
+.fab-whatsapp { background: linear-gradient(135deg, #25d366 0%, #1da851 100%); }
+.fab-phone { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+
+.fab-tooltip {
+    position: absolute;
+    right: 58px;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(8px);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.fab-item:hover .fab-tooltip {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+@media (max-width: 600px) {
+    .fab-messenger-widget {
+        bottom: 18px;
+        right: 16px;
+    }
+    .fab-main-btn {
+        width: 52px;
+        height: 52px;
+    }
+    .fab-item {
+        width: 44px;
+        height: 44px;
+    }
+    .fab-tooltip {
+        display: none;
     }
 }

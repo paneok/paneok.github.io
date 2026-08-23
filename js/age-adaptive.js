@@ -23,7 +23,7 @@ const AGE_PROFILES = {
         desc: "Мягкое знакомство, негромкая добрая музыка, тактильный поролоновый реквизит, мыльные пузыри и чуткие аниматоры с педагогическим образованием.",
         bullets: [
             { icon: "🧸", text: "Мягкий реквизит", bold: "без резких звуков" },
-            { icon: "🐱", text: "Плюшевые герои", bold: "Три кота, Синий Трактор" },
+            { icon: "🐱", text: "Плюшевые герои", bold: "Котики, мишки, трактор" },
             { icon: "🫧", text: "Нежные пузыри", bold: "и погружение" },
             { icon: "❤️", text: "Чуткие аниматоры", bold: "с педобразованием" }
         ],
@@ -36,7 +36,7 @@ const AGE_PROFILES = {
         title: "Сюжетные квесты и супергерои (5–7 лет): 100% погружение в мир любимых сказок",
         desc: "Захватывающие миссии, реалистичные костюмы 1-в-1 как в кино, крио-мороженое, серебряная дискотека и торжественная коронация именинника!",
         bullets: [
-            { icon: "🦸", text: "Образы 1-в-1", bold: "Человек-паук, Эльза, Бамблби" },
+            { icon: "🦸", text: "Образы 1-в-1", bold: "Супергерои, Принцессы, Роботы" },
             { icon: "🎯", text: "Сюжетный квест", bold: "с полосой препятствий" },
             { icon: "🍦", text: "Крио-мороженое", bold: "и научные фокусы" },
             { icon: "👑", text: "Коронация", bold: "и подарок имениннику" }
@@ -53,7 +53,7 @@ const AGE_PROFILES = {
             { icon: "😎", text: "Ведущие-Блогеры", bold: "на волне с подростками" },
             { icon: "📦", text: "Челленджи", bold: "«Треш-бокс», «Кусни/Лизни»" },
             { icon: "✨", text: "Неон-пати", bold: "лазеры и светящийся грим" },
-            { icon: "🎮", text: "Гейминг", bold: "Roblox, Brawl Stars, Уэнсдей" }
+            { icon: "🎮", text: "Гейминг", bold: "Крафт-игры, Блокс, Челленджи" }
         ],
         primaryCta: "Подобрать программу ↓",
         primaryLink: "#featured",
@@ -101,20 +101,18 @@ function setAgeProfile(ageKey, options = { save: true, filterCards: true }) {
         }
     });
 
-    // 2. Update Sticky Tabs Active State
-    document.querySelectorAll('.sticky-age-tab').forEach(tab => {
-        if (tab.getAttribute('data-age') === ageKey) {
-            tab.classList.add('active');
-        } else {
-            tab.classList.remove('active');
-        }
-    });
+    // 2. Dynamic Hero Background Theme Morphing
+    const heroSection = document.getElementById('home');
+    if (heroSection) {
+        heroSection.classList.remove('hero-theme-all', 'hero-theme-baby', 'hero-theme-kids', 'hero-theme-teens', 'hero-theme-school');
+        heroSection.classList.add(`hero-theme-${ageKey}`);
+    }
 
     // 3. Dynamic Text Morph in Hero
     const titleEl = document.getElementById('hero-dynamic-title');
     const descEl = document.getElementById('hero-dynamic-desc');
     const primaryBtn = document.getElementById('hero-primary-btn');
-    const whatsappBtn = document.getElementById('hero-whatsapp-btn');
+    const vkBtn = document.getElementById('hero-vk-btn');
     const bulletsContainer = document.getElementById('hero-bullets-grid');
 
     if (titleEl) {
@@ -132,8 +130,8 @@ function setAgeProfile(ageKey, options = { save: true, filterCards: true }) {
         primaryBtn.href = profile.primaryLink;
     }
 
-    if (whatsappBtn) {
-        whatsappBtn.href = `https://wa.me/79944336803?text=${encodeURIComponent(profile.whatsappText)}`;
+    if (vkBtn) {
+        vkBtn.href = 'https://vk.me/animator_holiday_spb';
     }
 
     if (bulletsContainer) {

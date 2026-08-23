@@ -333,11 +333,57 @@
     gap: 8px;
 }
 
+@media (max-width: 992px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 28px;
+    }
+
+    .pricing-card.is-popular {
+        transform: none;
+    }
+
+    .pricing-card.is-popular:hover {
+        transform: translateY(-4px);
+    }
+}
+
 @media (max-width: 768px) {
     .comparison-cols {
         grid-template-columns: 1fr;
     }
     .pricing-comparison-box {
         padding: 24px 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .pricing-section {
+        padding: 55px 0;
+    }
+
+    .pricing-card {
+        padding: 32px 18px 26px;
+        border-radius: 20px;
+    }
+
+    .pricing-title {
+        font-size: 1.35rem;
+    }
+
+    .pricing-price {
+        font-size: 1.95rem;
+    }
+
+    .pricing-features {
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+
+    .pricing-feature-item {
+        font-size: 0.9rem;
     }
 }

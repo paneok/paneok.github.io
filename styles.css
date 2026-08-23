@@ -3,6 +3,7 @@
    Модульная структура стилей (UI/UX Pro Max Architecture)
    ========================================================================== */
 
+@import url('css/fonts.css');
 @import url('css/tokens.css?v=20260824-mobile-overflow-fix');
 @import url('css/header.css?v=20260824-mobile-header-v4');
 @import url('css/hero.css');

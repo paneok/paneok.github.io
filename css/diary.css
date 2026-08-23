@@ -612,6 +612,48 @@
 
 /* ==================== MOBILE SINGLE-PAGE SLIDER (≤ 768px) ==================== */
 @media (max-width: 768px) {
+    .raccoon-diary-section {
+        padding: 4rem 0;
+    }
+
+    .diary-book-wrapper {
+        margin: 2.5rem auto 0;
+        padding: 0 12px;
+    }
+
+    .diary-closed-cover {
+        max-width: 340px;
+    }
+
+    .closed-cover-leather {
+        height: auto !important;
+        aspect-ratio: 3.2 / 4.5 !important;
+        max-height: 480px !important;
+        padding: 20px 16px !important;
+        border-radius: 16px 20px 20px 16px !important;
+    }
+
+    .closed-cover-title {
+        font-size: 1.5rem !important;
+        margin-bottom: 6px !important;
+    }
+
+    .closed-cover-subtitle {
+        font-size: 0.88rem !important;
+        margin-bottom: 16px !important;
+    }
+
+    .raccoon-badge-logo {
+        width: 85px !important;
+        height: 85px !important;
+        margin: 0 auto 16px !important;
+    }
+
+    .closed-cover-btn {
+        padding: 0.75rem 1.4rem !important;
+        font-size: 0.95rem !important;
+    }
+
     .diary-book-wrapper.diary-fullscreen-active {
         padding: 0 10px !important;
     }
@@ -627,7 +669,7 @@
     .diary-book-wrapper.diary-fullscreen-active .diary-notebook-3d {
         flex-direction: column !important;
         height: auto !important;
-        min-height: 520px !important;
+        min-height: 480px !important;
         padding: 0 !important;
         background: transparent !important;
         border: none !important;
@@ -656,5 +698,26 @@
         border-radius: 14px !important;
         border-right: 2px solid #c8bda8 !important;
         padding: 0.6rem 0.9rem !important;
+    }
+}
+
+@media (max-width: 420px) {
+    .diary-closed-cover {
+        max-width: 290px;
+    }
+
+    .closed-cover-leather {
+        aspect-ratio: 3.2 / 4.6 !important;
+        padding: 16px 12px !important;
+    }
+
+    .closed-cover-title {
+        font-size: 1.3rem !important;
+    }
+
+    .raccoon-badge-logo {
+        width: 72px !important;
+        height: 72px !important;
+        margin: 0 auto 12px !important;
     }
 }

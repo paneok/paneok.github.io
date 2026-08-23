@@ -68,9 +68,30 @@
 
 @media (max-width: 640px) {
     .guarantees-grid {
-        grid-template-columns: 1fr;
-        max-width: 400px;
-        margin-left: auto;
-        margin-right: auto;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .guarantee-card {
+        padding: 18px 14px;
+        border-radius: 16px;
+    }
+
+    .guarantee-icon-wrap {
+        width: 44px;
+        height: 44px;
+        font-size: 1.35rem;
+        margin-bottom: 12px;
+        border-radius: 12px;
+    }
+
+    .guarantee-title {
+        font-size: 0.95rem;
+        margin-bottom: 6px;
+    }
+
+    .guarantee-desc {
+        font-size: 0.78rem;
+        line-height: 1.4;
     }
 }

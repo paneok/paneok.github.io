@@ -1,6 +1,51 @@
 /* ==========================================================================
-   NATIVE AGE ZONES HERO & STICKY BAR STYLES (Zero Layout Shift)
+   NATIVE AGE ZONES HERO STYLES & DYNAMIC AGE BACKGROUNDS
    ========================================================================== */
+
+/* Dynamic Hero Section Background Themes (Smooth 60FPS Cross-fade) */
+.hero {
+    transition: background 0.7s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* 1. All Profiles (Default Magical Purple) */
+.hero.hero-theme-all {
+    background: 
+        radial-gradient(circle at 50% 25%, rgba(168, 85, 247, 0.45) 0%, rgba(109, 40, 217, 0) 65%),
+        radial-gradient(circle at 85% 75%, rgba(236, 72, 153, 0.25) 0%, rgba(124, 58, 237, 0) 50%),
+        linear-gradient(135deg, #5b21b6 0%, #6d28d9 28%, #7c3aed 62%, #8b5cf6 100%) !important;
+}
+
+/* 2. Baby 2–4 years (Soft Warm Candy Pink & Berry Wonderland) */
+.hero.hero-theme-baby {
+    background: 
+        radial-gradient(circle at 30% 25%, rgba(244, 114, 182, 0.5) 0%, rgba(219, 39, 119, 0) 60%),
+        radial-gradient(circle at 80% 80%, rgba(251, 146, 60, 0.35) 0%, rgba(236, 72, 153, 0) 50%),
+        linear-gradient(135deg, #4c0519 0%, #831843 30%, #be185d 65%, #db2777 100%) !important;
+}
+
+/* 3. Kids 5–7 years (Superhero Dynamic Royal Ultramarine & Amber Adventure) */
+.hero.hero-theme-kids {
+    background: 
+        radial-gradient(circle at 75% 20%, rgba(245, 158, 11, 0.45) 0%, rgba(217, 119, 6, 0) 60%),
+        radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.4) 0%, rgba(37, 99, 235, 0) 50%),
+        linear-gradient(135deg, #1e1b4b 0%, #312e81 30%, #4338ca 65%, #4f46e5 100%) !important;
+}
+
+/* 4. Teens 8–12 years (Cyber Neon Electric & Cyberpunk Night Party) */
+.hero.hero-theme-teens {
+    background: 
+        radial-gradient(circle at 25% 25%, rgba(6, 182, 212, 0.5) 0%, rgba(8, 145, 178, 0) 60%),
+        radial-gradient(circle at 85% 75%, rgba(168, 85, 247, 0.45) 0%, rgba(147, 51, 234, 0) 50%),
+        linear-gradient(135deg, #020617 0%, #0f172a 35%, #164e63 70%, #0891b2 100%) !important;
+}
+
+/* 5. Kindergarten & School (Emerald Festive & Gold Triumph) */
+.hero.hero-theme-school {
+    background: 
+        radial-gradient(circle at 30% 25%, rgba(16, 185, 129, 0.5) 0%, rgba(5, 150, 105, 0) 60%),
+        radial-gradient(circle at 80% 75%, rgba(245, 158, 11, 0.4) 0%, rgba(217, 119, 6, 0) 50%),
+        linear-gradient(135deg, #022c22 0%, #064e3b 35%, #065f46 65%, #1e1b4b 100%) !important;
+}
 
 /* Top Native Segmented Zones in Hero */
 .hero-age-zones {
@@ -106,8 +151,46 @@
     margin-right: auto;
 }
 
-#hero-bullets-grid {
+#hero-bullets-grid,
+.hero-bullets-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 680px;
+    margin: 1.5rem auto 0;
     min-height: 48px;
+    position: relative;
+    z-index: 12;
+}
+
+.hero-bullet-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 18px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.50);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.08);
+    color: #1e1b4b;
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: left;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.hero-bullet-item strong {
+    color: #4c1d95;
+    font-weight: 900;
+}
+
+.hero-bullet-icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
 }
 
 .hero-buttons .btn {
