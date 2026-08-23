@@ -81,8 +81,9 @@ let currentAge = 'all';
 function triggerAgeAnimation(element) {
     if (!element) return;
     element.classList.remove('age-morph-fade');
-    void element.offsetWidth; // Trigger reflow
-    element.classList.add('age-morph-fade');
+    requestAnimationFrame(() => {
+        element.classList.add('age-morph-fade');
+    });
 }
 
 function setAgeProfile(ageKey, options = { save: true, filterCards: true }) {

@@ -284,9 +284,13 @@
         }
     }
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => new ParallaxStarfieldEngine());
+    if ('requestIdleCallback' in window) {
+        window.addEventListener('load', () => {
+            requestIdleCallback(() => new ParallaxStarfieldEngine(), { timeout: 1200 });
+        });
     } else {
-        new ParallaxStarfieldEngine();
+        window.addEventListener('load', () => {
+            setTimeout(() => new ParallaxStarfieldEngine(), 300);
+        });
     }
 })();

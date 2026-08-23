@@ -766,11 +766,15 @@ function createSnowFromButton() {
     spawnSnowflake();
 }
 
-// Запускаем снег после загрузки страницы
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', createSnowFromButton);
+// Запускаем сезонные конфетти кнопки только в idle-период
+if ('requestIdleCallback' in window) {
+    window.addEventListener('load', () => {
+        requestIdleCallback(createSnowFromButton, { timeout: 1500 });
+    });
 } else {
-    createSnowFromButton();
+    window.addEventListener('load', () => {
+        setTimeout(createSnowFromButton, 500);
+    });
 }
 
 // ==================== CONSOLE MESSAGE ====================
