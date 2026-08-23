@@ -94,23 +94,20 @@
                             <div id="child-birthday-block" class="conditional-block active">
                                 <div class="form-grid">
                                     <div class="form-group">
-                                        <label class="form-label" for="child-name">Имя именинника *</label>
-                                        <input type="text" id="child-name" class="form-input" placeholder="Как зовут ребенка?">
+                                        <label class="form-label" for="child-name">Имя ребенка (необязательно)</label>
+                                        <input type="text" id="child-name" class="form-input" placeholder="Как зовут именинника?">
                                     </div>
                                     <div class="form-group">
-                                        <label class="form-label">Пол именинника</label>
+                                        <label class="form-label">Возраст ребенка</label>
                                         <div class="gender-selector">
-                                            <div class="gender-card active" data-gender="boy">Мальчик 👦</div>
-                                            <div class="gender-card" data-gender="girl">Девочка 👧</div>
+                                            <div class="gender-card active" data-age="2-4">2–4 года 👶</div>
+                                            <div class="gender-card" data-age="5-7">5–7 лет 🦸</div>
+                                            <div class="gender-card" data-age="8-12">8–12 лет 🚀</div>
                                         </div>
                                     </div>
                                     <div class="form-group">
-                                        <label class="form-label" for="child-birthdate">Дата рождения именинника</label>
-                                        <input type="date" id="child-birthdate" class="form-input">
-                                    </div>
-                                    <div class="form-group">
-                                        <label class="form-label" for="children-count">Количество детей *</label>
-                                        <input type="number" id="children-count" class="form-input" min="1" max="100" value="10">
+                                        <label class="form-label" for="children-count">Количество детей (примерно)</label>
+                                        <input type="number" id="children-count" class="form-input" min="1" max="100" value="8">
                                     </div>
                                 </div>
                             </div>
@@ -118,16 +115,17 @@
                             <!-- General Event Info -->
                             <div class="form-grid" style="margin-top: 1.5rem;">
                                 <div class="form-group">
-                                    <label class="form-label" for="event-date">Дата праздника *</label>
-                                    <input type="date" id="event-date" class="form-input" required>
+                                    <label class="form-label" for="event-date">Желаемая дата праздника</label>
+                                    <input type="date" id="event-date" class="form-input">
                                 </div>
                                 <div class="form-group">
-                                    <label class="form-label" for="event-location">Место проведения *</label>
-                                    <input type="text" id="event-location" class="form-input" placeholder="Ресторан, лофт, на улице, дома" required>
+                                    <label class="form-label" for="event-location">Формат площадки</label>
+                                    <input type="text" id="event-location" class="form-input" placeholder="Дома, кафе, садик, пока выбираем">
                                 </div>
                                 <div class="form-group full-width">
-                                    <label class="form-label" for="event-address">Адрес праздника *</label>
-                                    <input type="text" id="event-address" class="form-input" placeholder="Улица, дом, квартира/офис" required>
+                                    <label class="form-label" for="event-address">Район или адрес (можно уточнить позже)</label>
+                                    <input type="text" id="event-address" class="form-input" placeholder="СПб или ЛО (точный адрес уточним в чате)">
+                                    <small style="color: #64748b; font-size: 0.8rem; margin-top: 4px; display: block;">🛡️ Точный адрес и нюансы площадки можно согласовать позже при подтверждении в WhatsApp</small>
                                 </div>
                             </div>
                         </div>

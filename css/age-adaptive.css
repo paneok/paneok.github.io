@@ -69,22 +69,23 @@
     color: #fef08a;
 }
 
-/* Active / Locked State */
+/* Active / Locked State - High-Contrast Solid Pill with Sunny Glow */
 .hero-age-zone.active {
-    background: #ffffff;
-    border-color: #ffffff;
-    color: #1e1b4b;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
-    transform: translateY(-2px) scale(1.02);
+    background: #ffffff !important;
+    border: 2px solid #f59e0b !important;
+    color: #1e1b4b !important;
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4), 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+    transform: translateY(-2px) scale(1.03);
 }
 
 .hero-age-zone.active .hero-age-zone-title {
-    color: #4c1d95;
+    color: #3b0764 !important;
+    font-weight: 900 !important;
 }
 
 .hero-age-zone.active .hero-age-zone-sub {
-    color: #7c3aed;
-    font-weight: 700;
+    color: #6d28d9 !important;
+    font-weight: 800 !important;
 }
 
 /* Zero Layout Shift Stabilizers */
