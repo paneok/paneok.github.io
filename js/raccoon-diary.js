@@ -295,7 +295,7 @@ function initRaccoonDiary() {
     // Dynamic scale calculator: keep the desktop book ratio and fit the viewport width.
     const scaleDiary = () => {
         const idealW = 1000;
-        const idealH = 660;
+        const idealH = 850;
         const totalW = 1200; // Account for the hanging sidebar tabs (190px offset)
         
         if (!diaryWrapper.classList.contains('diary-fullscreen-active')) {
@@ -344,13 +344,44 @@ function initRaccoonDiary() {
     const pagesViewport = diaryWrapper.querySelector('.diary-pages-viewport');
     let swipeStartX = 0;
     let swipeStartY = 0;
+    let boundaryTouchX = 0;
+    let boundaryTouchY = 0;
 
     if (pagesViewport) {
         pagesViewport.addEventListener('touchstart', (event) => {
             const touch = event.touches[0];
             swipeStartX = touch.clientX;
             swipeStartY = touch.clientY;
+            boundaryTouchX = touch.clientX;
+            boundaryTouchY = touch.clientY;
         }, { passive: true });
+
+        // Some mobile browsers do not reliably chain scrolling from pages
+        // that were hidden before a diary step became active. Hand the
+        // vertical gesture to the document explicitly at either boundary.
+        pagesViewport.addEventListener('touchmove', (event) => {
+            if (window.innerWidth > 768 || !diaryWrapper.classList.contains('diary-fullscreen-active')) return;
+
+            const touch = event.touches[0];
+            const moveX = touch.clientX - boundaryTouchX;
+            const scrollDelta = boundaryTouchY - touch.clientY;
+            boundaryTouchX = touch.clientX;
+            boundaryTouchY = touch.clientY;
+
+            if (Math.abs(scrollDelta) <= Math.abs(moveX)) return;
+
+            const activePage = pagesViewport.querySelector('.book-page.active-page');
+            if (!activePage) return;
+
+            const atTop = activePage.scrollTop <= 1;
+            const atBottom = activePage.scrollTop + activePage.clientHeight >= activePage.scrollHeight - 1;
+            const shouldHandOff = (scrollDelta < 0 && atTop) || (scrollDelta > 0 && atBottom);
+
+            if (!shouldHandOff) return;
+
+            if (event.cancelable) event.preventDefault();
+            window.scrollBy(0, scrollDelta);
+        }, { passive: false });
 
         pagesViewport.addEventListener('touchend', (event) => {
             if (window.innerWidth > 768 || !diaryWrapper.classList.contains('diary-fullscreen-active')) return;
@@ -377,4 +408,3 @@ function initRaccoonDiary() {
     // Start at the first step
     setStep(1);
 }
-

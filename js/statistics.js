@@ -59,12 +59,19 @@ const statsObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting && !entry.target.dataset.animated) {
             const statNumber = entry.target.querySelector('.stat-number');
-            const targetValue = statNumber.textContent;
+            if (!statNumber) return;
+            const targetValue = statNumber.textContent.trim();
 
             // Помечаем как анимированное
             entry.target.dataset.animated = 'true';
 
-            // Запускаем анимацию
+            // Если это гарантия 100%, не крутим счетчик, сразу оставляем 100%
+            if (targetValue.includes('%') || entry.target.textContent.includes('гарантия')) {
+                statNumber.textContent = '100%';
+                return;
+            }
+
+            // Запускаем анимацию для остальных карточек
             animateCounter(statNumber, targetValue, 2500);
         }
     });

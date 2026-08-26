@@ -153,48 +153,57 @@
 
 #hero-bullets-grid,
 .hero-bullets-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    max-width: 680px;
-    margin: 1.5rem auto 0;
-    min-height: 48px;
-    position: relative;
-    z-index: 12;
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 10px !important;
+    max-width: 960px !important;
+    margin: 1.2rem auto 0 !important;
+    min-height: 42px !important;
+    position: relative !important;
+    z-index: 12 !important;
 }
 
 .hero-bullet-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 10px 18px;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.50);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.08);
-    color: #1e1b4b;
-    font-size: 0.96rem;
-    font-weight: 700;
-    line-height: 1.35;
-    text-align: left;
-    transition: transform 0.2s ease, background 0.3s ease;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 8px 12px !important;
+    border-radius: 12px !important;
+    background: rgba(255, 255, 255, 0.16) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.30) !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08) !important;
+    color: #ffffff !important;
+    font-size: 0.84rem !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    text-align: center !important;
+    transition: all 0.25s cubic-bezier(0.2, 0, 0.2, 1) !important;
+}
+
+.hero-bullet-item:hover {
+    background: rgba(255, 255, 255, 0.26) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.55) !important;
 }
 
 .hero-bullet-item strong {
-    color: #4c1d95;
-    font-weight: 900;
+    color: #fef08a !important; /* Warm golden light highlight */
+    font-weight: 800 !important;
 }
 
 .hero-bullet-icon {
-    font-size: 1.25rem;
-    flex-shrink: 0;
-    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+    font-size: 1.05rem !important;
+    flex-shrink: 0 !important;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2)) !important;
+    line-height: 1 !important;
 }
 
 .hero-buttons .btn {
-    min-width: 250px;
+    min-width: 220px;
     text-align: center;
     justify-content: center;
 }
@@ -218,13 +227,20 @@
 /* ==========================================================================
    RESPONSIVE STYLES
    ========================================================================== */
-@media (max-width: 900px) {
+@media (max-width: 992px) {
     .hero-age-zones {
         flex-wrap: wrap;
         gap: 4px;
     }
     .hero-age-zone {
         flex: 1 1 calc(33.333% - 4px);
+    }
+    #hero-bullets-grid,
+    .hero-bullets-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        max-width: 600px !important;
+        gap: 8px !important;
+        margin: 1.1rem auto 0 !important;
     }
 }
 
@@ -246,5 +262,21 @@
     }
     .hero-age-zone-sub {
         font-size: 0.68rem;
+    }
+    #hero-bullets-grid,
+    .hero-bullets-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 6px !important;
+        max-width: 100% !important;
+        margin: 0.9rem auto 0 !important;
+    }
+    .hero-bullet-item {
+        padding: 6px 8px !important;
+        font-size: 0.76rem !important;
+        gap: 5px !important;
+        border-radius: 10px !important;
+    }
+    .hero-bullet-icon {
+        font-size: 0.95rem !important;
     }
 }
