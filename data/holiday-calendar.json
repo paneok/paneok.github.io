@@ -264,8 +264,8 @@
       "monthEnd": 9,
       "dayEnd": 30,
       "prelaunchDays": 15,
-      "audience": "детские сады",
-      "fallbackUrl": "catalog.html"
+      "audience": "детские сады, школы",
+      "fallbackUrl": "prazdnik-oseni.html"
     },
     {
       "slug": "den-uchitelya",

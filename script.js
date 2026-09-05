@@ -24,6 +24,7 @@ async function initDynamicHeaderHolidayButton() {
             { slug: '8-marta', title: '🌷 8 марта', monthStart: 2, dayStart: 25, monthEnd: 3, dayEnd: 9, fallbackUrl: 'catalog.html?filter=8-marta' },
             { slug: 'vypusknoy-v-detskom-sadu', title: '🎓 Выпускной', monthStart: 4, dayStart: 15, monthEnd: 6, dayEnd: 5, fallbackUrl: 'catalog.html?category=vypusknoy' },
             { slug: 'den-znaniy', title: '🍁 1 сентября', monthStart: 8, dayStart: 1, monthEnd: 9, dayEnd: 5, fallbackUrl: 'den-znaniy.html' },
+            { slug: 'prazdnik-oseni', title: '🍂 Праздник осени', monthStart: 9, dayStart: 6, monthEnd: 9, dayEnd: 30, fallbackUrl: 'prazdnik-oseni.html' },
             { slug: 'helloween', title: '🎃 Хэллоуин', monthStart: 10, dayStart: 1, monthEnd: 11, dayEnd: 1, fallbackUrl: 'catalog.html?filter=helloween' }
         ];
     }

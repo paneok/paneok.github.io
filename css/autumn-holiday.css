@@ -1,0 +1,811 @@
+﻿/* ========================================================================== 
+   AUTUMN HOLIDAY (ПРАЗДНИК ОСЕНИ) STYLES
+   Warm golden, amber & terracotta design system for Autumn Landing Page.
+   ========================================================================== */
+
+.autumn-page {
+    background: #fdfaf6;
+    color: #1c1917;
+}
+
+/* Hero Section */
+.autumn-hero {
+    position: relative;
+    padding: 6rem 0 4.5rem;
+    background: linear-gradient(135deg, rgba(120, 53, 15, 0.92) 0%, rgba(180, 83, 9, 0.88) 50%, rgba(194, 65, 12, 0.92) 100%);
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.autumn-hero-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.32;
+    background-image: url('../images/hero_september1_bg.jpg');
+    background-size: cover;
+    background-position: center top;
+    transition: opacity 0.5s ease;
+}
+
+.autumn-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 880px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.autumn-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 1.3rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.autumn-hero-title {
+    font-size: clamp(2.2rem, 4.6vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.autumn-hero-subtitle {
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.94);
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+/* Hero Chips */
+.autumn-hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2.2rem;
+}
+
+.autumn-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.95rem;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.autumn-hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-autumn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.9rem 2.2rem;
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 800;
+    border-radius: 999px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(217, 119, 6, 0.45);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-autumn-primary:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(217, 119, 6, 0.6);
+}
+
+@media (max-width: 600px) {
+    .autumn-hero {
+        padding: 4.25rem 0 2.5rem;
+    }
+
+    .autumn-hero-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .autumn-hero-badge { order: 1; margin-bottom: .85rem; }
+    .autumn-hero-title { order: 2; margin-bottom: .85rem; font-size: clamp(1.9rem, 9.5vw, 2.35rem); }
+    .autumn-hero-subtitle { order: 3; margin-bottom: 1.25rem; font-size: 1rem; }
+    .autumn-hero-cta { order: 4; gap: .7rem; margin-bottom: 1.25rem; }
+    .autumn-hero-chips { order: 5; gap: .5rem; margin-bottom: 0; }
+    .autumn-chip { padding: .36rem .7rem; font-size: .8rem; }
+    .btn-autumn-primary,
+    .autumn-hero-cta .btn-secondary { width: 100%; justify-content: center; }
+}
+
+/* Sections Base */
+.autumn-features {
+    padding: 4.5rem 0;
+    background: #ffffff;
+}
+
+.autumn-section-title {
+    text-align: center;
+    font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+    font-weight: 800;
+    color: #1c1917;
+    margin-bottom: 0.75rem;
+}
+
+.autumn-section-subtitle {
+    text-align: center;
+    font-size: 1.05rem;
+    color: #57534e;
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    line-height: 1.55;
+}
+
+.autumn-programs-kicker {
+    margin: 0 0 0.6rem;
+    color: #c2410c;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Program Rows (Alternating Zig-Zag) */
+.autumn-programs-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.autumn-program-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    background: #ffffff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #fed7aa;
+    box-shadow: 0 10px 30px rgba(180, 83, 9, 0.06);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.autumn-program-row:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px var(--row-shadow, rgba(194, 65, 12, 0.15));
+    border-color: var(--row-accent, #ea580c);
+}
+
+.autumn-program-row--reverse {
+    grid-template-columns: 1.15fr 1fr;
+}
+
+.autumn-program-row--reverse .autumn-row-media {
+    order: 2;
+}
+
+.autumn-program-row--reverse .autumn-row-content {
+    order: 1;
+}
+
+.autumn-row-media {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+    height: 100%;
+    background: #292524;
+    overflow: hidden;
+}
+
+.autumn-row-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.autumn-program-row:hover .autumn-row-img {
+    transform: scale(1.05);
+}
+
+.autumn-row-badge {
+    position: absolute;
+    top: 1.25rem;
+    left: 1.25rem;
+    background: rgba(28, 25, 23, 0.82);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #ffffff;
+    padding: 0.4rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+.autumn-row-content {
+    padding: clamp(1.8rem, 3.5vw, 2.8rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.autumn-row-age-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.85rem;
+    background: var(--row-badge-bg, #fef3c7);
+    color: var(--row-badge-color, #92400e);
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-radius: 999px;
+    align-self: flex-start;
+}
+
+.autumn-row-title {
+    font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+    font-weight: 800;
+    color: #1c1917;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.autumn-row-desc {
+    font-size: 0.98rem;
+    color: #57534e;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.autumn-row-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.25rem 0 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.autumn-row-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 0.92rem;
+    color: #292524;
+    font-weight: 500;
+}
+
+.autumn-row-list li span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    line-height: 1;
+}
+
+.autumn-row-meta {
+    display: flex;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.autumn-row-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #78716c;
+    background: #fafaf9;
+    border: 1px solid #e7e5e4;
+    padding: 0.32rem 0.75rem;
+    border-radius: 999px;
+}
+
+.autumn-row-action {
+    margin-top: 0.4rem;
+}
+
+.autumn-row-action .autumn-program-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.6rem;
+    background: var(--row-btn-bg, #ea580c);
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 800;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 14px var(--row-shadow, rgba(0,0,0,0.1));
+}
+
+.autumn-row-action .autumn-program-btn:hover {
+    background: var(--row-btn-hover, #c2410c);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px var(--row-shadow, rgba(0,0,0,0.2));
+}
+
+/* Palette variants per row */
+.autumn-program-row--toddler {
+    --row-accent: #f59e0b;
+    --row-shadow: rgba(245, 158, 11, 0.25);
+    --row-badge-bg: #fef3c7;
+    --row-badge-color: #92400e;
+    --row-btn-bg: #f59e0b;
+    --row-btn-hover: #d97706;
+}
+
+.autumn-program-row--preschool {
+    --row-accent: #ea580c;
+    --row-shadow: rgba(234, 88, 12, 0.25);
+    --row-badge-bg: #ffedd5;
+    --row-badge-color: #9a3412;
+    --row-btn-bg: #ea580c;
+    --row-btn-hover: #c2410c;
+}
+
+.autumn-program-row--school {
+    --row-accent: #15803d;
+    --row-shadow: rgba(21, 128, 61, 0.25);
+    --row-badge-bg: #dcfce7;
+    --row-badge-color: #166534;
+    --row-btn-bg: #15803d;
+    --row-btn-hover: #166534;
+}
+
+.autumn-program-row--bigfest {
+    --row-accent: #b45309;
+    --row-shadow: rgba(180, 83, 9, 0.25);
+    --row-badge-bg: #fef3c7;
+    --row-badge-color: #78350f;
+    --row-btn-bg: #b45309;
+    --row-btn-hover: #92400e;
+}
+
+@media (max-width: 860px) {
+    .autumn-programs-rows {
+        gap: 1.5rem;
+    }
+
+    .autumn-program-row,
+    .autumn-program-row--reverse {
+        grid-template-columns: 1fr;
+        border-radius: 20px;
+    }
+
+    .autumn-program-row--reverse .autumn-row-media {
+        order: 0;
+    }
+
+    .autumn-program-row--reverse .autumn-row-content {
+        order: 1;
+    }
+
+    .autumn-row-media {
+        min-height: 240px;
+        height: 240px;
+    }
+
+    .autumn-row-content {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .autumn-row-action .autumn-program-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* B2B Proof Section for Kindergartens & Schools */
+.autumn-b2b-proof {
+    padding: clamp(3.5rem, 6vw, 5rem) 0;
+    background: #ffffff;
+    border-block: 1px solid #fed7aa;
+}
+
+.autumn-b2b-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    background: #fed7aa;
+    border: 1px solid #fed7aa;
+    border-radius: 18px;
+}
+
+.autumn-b2b-item {
+    min-height: 210px;
+    padding: 1.6rem;
+    background: #ffffff;
+}
+
+.autumn-b2b-number {
+    display: inline-block;
+    margin-bottom: 1.1rem;
+    color: #c2410c;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.autumn-b2b-item h3 {
+    margin: 0 0 0.65rem;
+    color: #1c1917;
+    font-size: 1.1rem;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.autumn-b2b-item p {
+    margin: 0;
+    color: #57534e;
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+    .autumn-b2b-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+    .autumn-b2b-grid { grid-template-columns: 1fr; }
+    .autumn-b2b-item { min-height: 0; }
+}
+
+/* Benefits Strip */
+.autumn-benefits-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 900px) {
+    .autumn-benefits-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+    .autumn-benefits-strip { grid-template-columns: 1fr; }
+}
+
+.autumn-benefit {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    background: #fffbeb;
+    border: 1.5px solid #fde68a;
+    border-radius: 16px;
+    padding: 1.1rem 1.3rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #292524;
+    line-height: 1.4;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.autumn-benefit:hover {
+    border-color: #f59e0b;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.12);
+}
+
+.autumn-benefit-number {
+    flex: 0 0 auto;
+    color: #d97706;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+/* Kindergarten Highlight Block */
+.autumn-kinder-section {
+    padding: 4.5rem 0;
+    background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 50%, #ffedd5 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.autumn-kinder-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+@media (max-width: 820px) {
+    .autumn-kinder-inner { grid-template-columns: 1fr; }
+}
+
+.autumn-kinder-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 1rem;
+    background: rgba(194, 65, 12, 0.12);
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #9a3412;
+    letter-spacing: 0.4px;
+    margin-bottom: 1rem;
+}
+
+.autumn-kinder-title {
+    font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+    font-weight: 800;
+    color: #1c1917;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.autumn-kinder-text {
+    font-size: 1rem;
+    color: #44403c;
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+}
+
+.autumn-kinder-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.autumn-kinder-feature {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+    color: #292524;
+    font-weight: 600;
+}
+
+.autumn-kinder-feature::before {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    background: #ea580c;
+    border-radius: 50%;
+    content: '';
+}
+
+.autumn-kinder-visual {
+    background: linear-gradient(135deg, #f59e0b 0%, #ea580c 60%, #c2410c 100%);
+    border-radius: 28px;
+    padding: 2.5rem;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(194, 65, 12, 0.25);
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.autumn-kinder-visual-label {
+    margin: 0 0 0.8rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.autumn-kinder-visual h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    color: #ffffff;
+}
+
+.autumn-kinder-visual p {
+    font-size: 0.94rem;
+    color: rgba(255, 255, 255, 0.92);
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* Package Pricing Section */
+.autumn-packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+}
+
+.autumn-pkg-card {
+    position: relative;
+    background: #ffffff;
+    border: 2px solid #fed7aa;
+    border-radius: 24px;
+    padding: 2.2rem 1.8rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.autumn-pkg-card.popular {
+    border-color: #ea580c;
+    box-shadow: 0 12px 35px rgba(234, 88, 12, 0.18);
+}
+
+.autumn-pkg-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(180, 83, 9, 0.12);
+}
+
+.autumn-pkg-badge {
+    position: absolute;
+    top: -14px;
+    right: 20px;
+    background: linear-gradient(135deg, #f59e0b, #ea580c);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.autumn-pkg-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #1c1917;
+    margin-bottom: 0.4rem;
+}
+
+.autumn-pkg-price {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #c2410c;
+    margin-bottom: 0.3rem;
+}
+
+.autumn-pkg-meta {
+    margin: 0 0 1.2rem;
+    color: #78716c;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.autumn-pkg-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.autumn-pkg-list li {
+    font-size: 0.92rem;
+    color: #44403c;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.autumn-pkg-list li::before {
+    content: "✓";
+    color: #15803d;
+    font-weight: 800;
+}
+
+.autumn-pkg-btn {
+    margin-top: auto;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    text-align: center;
+    border-radius: 999px;
+    background: #ea580c;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.2s ease;
+    display: block;
+}
+
+.autumn-pkg-btn:hover {
+    background: #c2410c;
+    transform: translateY(-2px);
+}
+
+/* Venue Cards Grid */
+.autumn-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.autumn-venue-card {
+    min-height: 235px;
+    padding: 1.65rem;
+    background: #ffffff;
+    border: 1px solid #fed7aa;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(180, 83, 9, 0.04);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.autumn-venue-card:hover {
+    transform: translateY(-4px);
+    border-color: #f59e0b;
+    box-shadow: 0 14px 30px rgba(245, 158, 11, 0.12);
+}
+
+.autumn-card-index {
+    display: inline-block;
+    margin-bottom: 1.1rem;
+    color: #c2410c;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.autumn-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1c1917;
+    margin-bottom: 0.6rem;
+}
+
+.autumn-card-desc {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: #57534e;
+    margin: 0;
+}
+
+/* Form Styles */
+.autumn-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.autumn-form-status {
+    min-height: 1.4em;
+    margin: 0.9rem 0 0;
+    color: #57534e;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .autumn-form-grid {
+        grid-template-columns: 1fr;
+    }
+}

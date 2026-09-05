@@ -9,9 +9,46 @@
 
 @media (min-width: 769px) {
     .diary-book-wrapper.diary-fullscreen-active .diary-notebook-3d {
-        height: 850px !important;
+        height: 660px !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .book-page {
+        padding: 1.6rem 1.8rem 1.6rem 1.8rem !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .book-page.page-front {
+        padding-right: 2.8rem !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .book-page.page-back {
+        padding-left: 2.8rem !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .entry-title {
+        font-size: 1.3rem !important;
+        margin-bottom: 0.5rem !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .entry-text {
+        font-size: 0.88rem !important;
+        line-height: 1.5 !important;
+        margin-bottom: 0.6rem !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .polaroid-image-placeholder {
+        width: 140px !important;
+        height: 105px !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .raccoon-diary-reaction {
+        width: 65px !important;
+    }
+
+    .diary-book-wrapper.diary-fullscreen-active .polaroid-photo {
+        padding: 0.45rem 0.45rem 0.8rem !important;
     }
 }
+
 
 /* Mobile diary: one readable page instead of the desktop 3D spread. */
 @media (max-width: 768px) {
