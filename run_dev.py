@@ -43,7 +43,7 @@ if __name__ == "__main__":
     server_thread = threading.Thread(target=run_server, args=(port,), daemon=True)
     server_thread.start()
 
-    open_browser(port, "new-year.html")
+    open_browser(port, "index.html")
 
     # Держим основной поток, пока жив сервер
     try:

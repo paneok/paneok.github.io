@@ -1,33 +1,145 @@
-/* Keep age selector geometry identical in default, hover and active states. */
-.hero-age-zone {
-    min-width: 0 !important;
-    min-height: 66px !important;
+/* ==========================================================================
+   HERO AGE ZONES GEOMETRY & STABILITY (ZERO LAYOUT SHIFT & NO JUMP)
+   ========================================================================== */
+
+/* 1. Expand Hero Content & Ribbon so all 5 cells have generous width */
+.hero-content {
+    max-width: 1060px !important;
+}
+
+.hero-age-zones {
+    max-width: 1020px !important;
+    width: 100% !important;
+    gap: 8px !important;
+    padding: 6px !important;
     box-sizing: border-box !important;
-    border-width: 2px !important;
-    border-color: transparent !important;
+}
+
+/* 2. Strict, identical cell geometry across default, hover and active states */
+.hero-age-zone {
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    height: 66px !important;
+    min-height: 66px !important;
+    padding: 8px 10px !important;
+    box-sizing: border-box !important;
+    border: 2px solid transparent !important;
+    border-radius: 15px !important;
+    transform: none !important;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.hero-age-zone:hover {
+    background: rgba(255, 255, 255, 0.18) !important;
+    border: 2px solid rgba(255, 255, 255, 0.35) !important;
+    transform: none !important;
 }
 
 .hero-age-zone.active {
-    border-width: 2px !important;
-    border-color: #f59e0b !important;
+    background: #ffffff !important;
+    border: 2px solid #f59e0b !important;
+    box-shadow: 0 8px 24px rgba(245, 158, 11, 0.4), 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+    transform: none !important; /* Eliminate scale(1.03) and translateY which shift pixels */
+}
+
+/* 3. Text lines stabilization: single line for title and single line for subtitle */
+.hero-age-zone-title {
+    font-size: 0.93rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+}
+
+.hero-age-zone.active .hero-age-zone-title {
+    color: #3b0764 !important;
+    font-weight: 800 !important; /* Keep same font-weight to prevent horizontal glyph expansion */
 }
 
 .hero-age-zone-sub,
 .hero-age-zone.active .hero-age-zone-sub {
+    font-size: 0.73rem !important;
     font-weight: 600 !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    margin-top: 3px !important;
 }
 
-@media (max-width: 600px) {
+.hero-age-zone.active .hero-age-zone-sub {
+    color: #6d28d9 !important;
+}
+
+/* 4. Hero Dynamic Text Stabilization (Zero shift between age profiles) */
+#hero-dynamic-title {
+    min-height: 2.8em !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-bottom: 0.8rem !important;
+}
+
+#hero-dynamic-desc {
+    min-height: 3.6em !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    max-width: 880px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* 5. Mobile & Tablet Adaptations */
+@media (max-width: 900px) and (min-width: 601px) {
+    .hero-age-zones {
+        max-width: 100% !important;
+        gap: 5px !important;
+        padding: 4px !important;
+    }
+
     .hero-age-zone {
-        height: 68px !important;
-        min-height: 68px !important;
-        padding: 8px 4px !important;
+        padding: 6px 4px !important;
+        height: 64px !important;
+        min-height: 64px !important;
     }
 
     .hero-age-zone-title {
+        font-size: 0.82rem !important;
+        gap: 4px !important;
+    }
+
+    .hero-age-zone-sub {
+        font-size: 0.66rem !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-age-zones {
+        display: flex !important;
+        width: 100% !important;
         max-width: 100% !important;
-        flex-wrap: nowrap !important;
+        padding: 3px !important;
+        gap: 3px !important;
+    }
+
+    .hero-age-zone {
+        height: 68px !important;
+        min-height: 68px !important;
+        padding: 8px 2px !important;
+    }
+
+    .hero-age-zone-title {
+        font-size: clamp(0.6rem, 2.6vw, 0.76rem) !important;
         white-space: nowrap !important;
+        gap: 3px !important;
+    }
+
+    .hero-age-zone-icon {
+        font-size: 0.9rem !important;
     }
 
     .hero-age-zone-sub,
@@ -36,9 +148,10 @@
         min-width: 0 !important;
         min-height: 1.1em !important;
         overflow: hidden !important;
-        font-size: clamp(0.5rem, 2.35vw, 0.64rem) !important;
+        font-size: clamp(0.5rem, 2.3vw, 0.62rem) !important;
         line-height: 1.1 !important;
         white-space: nowrap !important;
         text-overflow: clip !important;
     }
 }
+

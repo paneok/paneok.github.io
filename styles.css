@@ -15,7 +15,6 @@
 @import url('css/values-guarantees.css');
 @import url('css/diary.css');
 @import url('css/diary-mobile.css?v=20260827-diary-scroll-chain-v6');
-@import url('css/age-zone-stability.css?v=20260827-age-zones-v2');
 @import url('css/carousel.css');
 @import url('css/reviews.css');
 @import url('css/quiz.css');
@@ -23,3 +22,4 @@
 @import url('css/catalog.css');
 @import url('css/contact.css');
 @import url('css/age-adaptive.css');
+@import url('css/age-zone-stability.css?v=20260906-zero-jump-v3');
