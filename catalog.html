@@ -2,7 +2,16 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <script>
+        (function () {
+            var host = window.location.hostname.toLowerCase();
+            if (host === 'paneok.github.io' || host === 'www.paneok.github.io') {
+                window.location.replace('https://xn----7sbaf6ayaflkimi3j.xn--p1ai' + window.location.pathname + window.location.search + window.location.hash);
+            }
+        })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://xn----7sbaf6ayaflkimi3j.xn--p1ai/catalog.html">
     <title>Каталог персонажей и программ — Мастерская праздников "Енот в деле"</title>
     <link rel="icon" href="favicon.svg?v=20260514" type="image/svg+xml">
     <link rel="preload" href="css/bundle.min.css?v=20260824-localfonts-v1" as="style">
